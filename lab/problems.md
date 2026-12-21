@@ -23,7 +23,7 @@
 | P014 | 부천 분관 입지 최적화: 어디에 몇 개를 두면 가장 많은 시민이 가까워지나 | 씨앗 D, P001 | data/sgis/emd_*, 도서관 목록, (P021 연결표 먼저) | 2·3·3·3·3=14 | 후보 | 0 | |
 | P015 | 신간 수요 조기 예측: 전국 대출 추세로 몇 달 뒤 인기 도서 맞히기 | 씨앗 E | lib-collection(이번 세션 접근 안 됨), data/d4l_region(비공개로 옮김) | 3·3·1·3·2=12 | 막힘 | 0 | 12-21 19시: lib-collection 접근 실패 2번(세션 저장소 범위 밖) → 사용자에게 이슈 |
 | P016 | 한국 문화 인프라 패널: 시군구×연도 문화시설·예산·이용 묶음 공개 | 씨앗 F | data/unified/by_sigungu.csv, data/chongram-*, data/population | 2·3·3·3·2=13 | 후보 | 0 | |
-| P017 | 정책 질문 → 근거 자동 생성기, '답할 수 없음'도 가려내는가(시험 질문 100개) | 씨앗 G, GPT 안건(12-21) | catalog/coverage.md, catalog/all_index.json, catalog/license_check.csv, data/*/meta.json | 3·3·2·3·3=14 | 진행 | 1 | 12-21 19시: 시험 질문 46개(a16·b10·c11·d9), 채점 기준, 주장 C017-01~08(미검증) |
+| P017 | 정책 질문 → 근거 자동 생성기, '답할 수 없음'도 가려내는가(시험 질문 100개) | 씨앗 G, GPT 안건(12-21) | catalog/coverage.md, catalog/all_index.json, catalog/license_check.csv, data/*/meta.json | 3·3·2·3·3=14 | 진행 | 1 | 12-21 19시: 시험 질문 46개(a16·b10·c11·d9), 채점 기준, 주장 C017-01~08 중 6 확인(05·06 미검증) |
 | P018 | 장애인 편의시설: 시군구별 도서관 편의시설 갖춤 정도와 빈 곳 | 새 자료(발굴, 팀장 첫 바퀴) | data/access_facility/library.csv, by_sigungu.csv | 2·2·3·3·2=12 | 후보 | 0 | |
 | P019 | 학교도서관이 공공도서관 빈자리를 메우는가: 시군구별 학교도서관 장서·이용 × 공공도서관 수 | 옆 문제 엮기(P001×schoollib) | data/schoollib/, data/chongram-lib, data/population | 3·2·3·3·2=13 | 후보 | 0 | |
 | P020 | 작은도서관 사라짐 신호: 2022→2024 통계에서 빠진 작은도서관과 지역 특징 | 새 자료 | data/libsta_small(비공개로 옮김 → 결론만), data/reading-rooms | 3·3·2·2·2=12 | 후보 | 0 | |
