@@ -95,6 +95,78 @@ def lo_vec(idx): return (D0[:, idx].min(axis=1) > T) if idx else np.ones(37, boo
 X, Y, CD, COV = grid(*GRID)
 COVf = COV.astype(np.float64)
 print(f'[준비] 후보점 간격 {GRID[0]:g}m 원점({GRID[1]:g},{GRID[2]:g}) {len(X):,}')
+
+# ---- (12-22 04시 추가) 낮·밤 함께 보기: 여섯째 인자 '낮밤' 이면 이것만 하고 끝낸다 ----
+#  낮 덮임 D(p) = 평소(16곳 모두, 시각 안 봄) 1.5km 밖 추정 인구 중 새 점 p 의 1.5km 안에 드는 몫.
+#     고를 때는 C014-19 의 20m 칸 근사(남은 조각을 EPSG:5179 20m 칸, 칸 중심 조각 안, 칸 값=동 인구/동 넓이×400㎡, 칸 중심 ≤1,500m),
+#     고른 점의 값은 exact()(quad_segs=256 원 합집합, 면적 균등)로 다시 잰다.
+#  밤 덮임 N(p) = 지금 가장 나쁜 날(월~금 20시) 하한 − 새 점을 더한 가장 나쁜 날 하한 (C014-20 정의).
+#  함께 점수 S_w(p) = w·D(p)/max D + (1−w)·N(p)/max N. 본 추정 w=0.5. 같으면 D 큰 것, 그다음 점 순서.
+#  w 를 0~1 로 0.001 씩 움직여 1위 점이 든 동이 바뀌는 곳을 찾고, 바뀌는 두 점 사이 정확한 문턱을 식으로 잰다.
+if len(sys.argv) > 6 and sys.argv[6] == '낮밤':
+    print(f'[인구] SGIS 2025 부천 37동 합 {int(POP.sum()):,}')
+    ALL = list(range(16)); U16 = lib_union(ALL)
+    cx, cy, cw, cd = [], [], [], []
+    for j, p in enumerate(POLY):
+        r = p.difference(U16)
+        if r.area <= 1: continue
+        x0, y0, x1, y1 = r.bounds
+        XX, YY = np.meshgrid(np.arange(np.floor(x0 / 20) * 20 + 10, x1, 20), np.arange(np.floor(y0 / 20) * 20 + 10, y1, 20))
+        XX, YY = XX.ravel(), YY.ravel(); m = shapely.contains_xy(r, XX, YY)
+        cx += list(XX[m]); cy += list(YY[m]); cw += [POP[j] / AREA[j] * 400] * int(m.sum()); cd += [j] * int(m.sum())
+    cx, cy, cw = map(np.array, (cx, cy, cw))
+    e16 = exact(ALL)
+    print(f'[낮 평소] 16곳 1.5km 밖 추정 {e16[2]:,.0f} (C014-14: 49,219) · 칸 {len(cx):,} 칸 합 {cw.sum():,.0f} (C014-19: 49,241)')
+    D = np.zeros(len(X))
+    for s in range(0, len(X), 500):
+        d2 = (X[s:s+500, None] - cx[None]) ** 2 + (Y[s:s+500, None] - cy[None]) ** 2
+        D[s:s+500] = ((d2 <= T * T) * cw[None]).sum(1)
+    def D_exact(p): return e16[2] - exact(ALL, Point(X[p], Y[p]))[2]
+    RES = []
+    for basis in ('열람실(표준)', '자료실(누리집)'):
+        LO = {d: lo_vec([i for i, L in enumerate(libs) if open_at(basis, L, d)]) for d in '월화금'}
+        W0 = max(int(LO[d] @ POP) for d in LO)
+        W = np.max(np.stack([(LO[d][None] & ~COV) @ POP for d in '월화금']), axis=0)
+        N = W0 - W
+        Dm, Nm = D.max(), N.max(); pd_, pn_ = int(np.argmax(D)), None
+        # 밤 최적: N 최대 중 D 최대
+        hn = np.where(N == Nm)[0]; pn_ = int(hn[np.argmax(D[hn])])
+        def best(w):
+            Sc = w * D / Dm + (1 - w) * N / Nm; mx = Sc.max(); c = np.where(Sc >= mx - 1e-12)[0]
+            return int(c[np.argmax(D[c])])
+        p5 = best(0.5)
+        print(f'\n===== {basis} · 밤 = 평일 20시 · 지금 가장 나쁜 날 하한 {W0:,}')
+        for lab, p in (('낮 최적', pd_), ('밤 최적', pn_), ('함께 w=0.5', p5)):
+            de = D_exact(p)
+            print(f'  {lab}: {DN[CD[p]]} · 낮 덮임 칸 {D[p]:,.0f}(정확 {de:,.0f}) = 낮 최댓값의 {D[p]/Dm*100:.1f}% · 밤 하한 {int(W[p]):,} (덮임 {int(N[p]):,} = 밤 최댓값의 {N[p]/Nm*100:.1f}%)')
+            RES.append([basis, lab, DN[CD[p]], round(D[p]), round(de), round(D[p] / Dm * 100, 1), int(W[p]), int(N[p]), round(N[p] / Nm * 100, 1)])
+        # 같은 S(0.5) 최댓값을 내는 점들이 든 동
+        S5 = 0.5 * D / Dm + 0.5 * N / Nm; t5 = np.argsort(-S5)[:2000]
+        top = {}
+        for p in t5:
+            j = DN[CD[p]]
+            if j not in top: top[j] = (round(S5[p], 4), round(D[p]), int(N[p]))
+            if len(top) == 6: break
+        print('  w=0.5 동별 최고 점수 상위 6동:', ' · '.join(f'{k} {v[0]}(낮 {v[1]:,}·밤 {v[2]:,})' for k, v in top.items()))
+        # 문턱
+        prev = None; segs = []
+        for w in np.round(np.arange(0, 1.0001, 0.001), 3):
+            p = best(w)
+            if prev is None or p != prev[1]:
+                if prev is not None:
+                    a, b = prev[1], p   # 두 점 점수가 같아지는 w: w(Da-Db)/Dm + (1-w)(Na-Nb)/Nm = 0
+                    dA = (D[a] - D[b]) / Dm; nA = (N[a] - N[b]) / Nm
+                    wx = nA / (nA - dA) if nA != dA else float('nan')
+                    segs.append((round(float(wx), 4), DN[CD[a]], DN[CD[b]], round(D[b]), int(N[b])))
+                prev = (w, p)
+        print(f'  w=0 에서 1위: {DN[CD[best(0.0)]]} · 바뀌는 곳: ' + ' | '.join(f'w={s[0]} {s[1]}→{s[2]}(낮 {s[3]:,}·밤 {s[4]:,})' for s in segs))
+        RES.append([basis, '문턱', ' | '.join(f'w={s[0]}:{s[1]}→{s[2]}' for s in segs), '', '', '', '', '', ''])
+    if OUTDIR:
+        os.makedirs(OUTDIR, exist_ok=True)
+        w_ = csv.writer(open(f'{OUTDIR}/P014_낮밤_한장.csv', 'w', encoding='utf-8-sig', newline=''))
+        w_.writerow(['운영시간판', '고르는 법', '점이 든 동', '낮덮임_칸근사', '낮덮임_정확', '낮_최댓값대비%', '밤_가장나쁜날하한', '밤덮임', '밤_최댓값대비%']); w_.writerows(RES)
+        print('CSV 씀:', OUTDIR)
+    sys.exit(0)
 OUT = []; SENS = []; DONGS = []
 
 def worst3(per):  # per: {'월','화','금'} → exact tuple
