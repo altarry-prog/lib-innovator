@@ -7,7 +7,8 @@ lab/board/_안건/gpt-대기표.csv 로 쓴다.
 쓰는 법:  python3 code/정리_gpt대기표.py "2026-12-22 03:21"   (기준 시각, 한국 시간. 빼면 지금 시각)
 메모의 시각 꼴(섞여 있음): '2026-12-22 02:21부터' / '12-22 00시부터' / '12-21 23시부터'.
 연도가 없으면 기준 시각의 연도, '00시'는 00분으로 친다.
-새 주장으로 대체된 옛 주장은 뺀다: 메모에 'gpt 기다림 끝' · '대체됨' · 'C000-00 로 대체' 가 있는 것(2026-12-22 06:21).
+새 주장으로 대체된 옛 주장은 뺀다: 메모에 'gpt 기다림 끝' · '대체됨' · 'C000-00 로 대체' · '→ 대체(C000-00' 가 있는 것(2026-12-22 08:21).
+표는 오래 기다린 순서로 쓴다.
 'gpt 대기' 뒤에 시각이 없는 주장은 표에 '시각 없음'으로 넣고 기다린 시간은 빈칸.
 """
 import csv, glob, os, re, sys
@@ -21,7 +22,7 @@ OUT = os.path.join(ROOT, "lab/board/_안건/gpt-대기표.csv")
 PAT = re.compile(r"gpt 대기\(\s*(?:(\d{4})-)?(\d{1,2})-(\d{1,2})\s+(\d{1,2})(?::(\d{2})|시)")
 
 
-OLD = re.compile(r"gpt 기다림 끝|대체됨|C\d{3}-\d+\s*(?:으)?로 대체")
+OLD = re.compile(r"gpt 기다림 끝|대체됨|→ 대체\(C\d{3}-\d+|C\d{3}-\d+\s*(?:으)?로 대체")
 
 
 def items_of(d):
@@ -63,7 +64,7 @@ def main():
                     repos.append(str(r))
             text = re.sub(r"\s+", " ", str(c.get("주장", ""))).strip()[:40]
             rows.append([prob, c.get("id", ""), st, hrs, ";".join(repos), text])
-    rows.sort(key=lambda r: (r[0], str(r[1])))
+    rows.sort(key=lambda r: (-(r[3] if r[3] != "" else -1), r[0], str(r[1])))  # 오래 기다린 순서
     with open(OUT, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["문제", "주장id", "기다리기시작", f"기다린시간_h(기준 {base:%Y-%m-%d %H:%M})", "원천저장소", "주장_첫40자"])

@@ -1,7 +1,7 @@
 # P043 검증원 재계산 (2026-12-22 04:21 바퀴) — 연구원 스크립트를 보지 않고 주장 문장과 원천만으로 따로 씀.
 # 쓰는 법: python3 code/P043_검증_0421.py <경계 geojson>
 #   환경변수 DATA_ROOT(기본 ..): culture-standard, gov-lib-data, gov-ax-lab, bucheon-diorama 가 놓인 폴더
-#   경계: github.com/vuski/admdongkor ver20261001/HangJeongDong_ver20261001.geojson (sha256 843ece3a…a605)
+#   경계: github.com/vuski/admdongkor ver20261001/HangJeongDong_ver20261001.geojson (sha256 843ece3a…e605)
 # 출력은 곳 수·동 수·인구 합만. 사립 작은도서관 이름·주소·좌표는 찍지 않는다.
 import csv, gzip, json, os, re, sys
 from shapely.geometry import shape, Point

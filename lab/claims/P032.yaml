@@ -44,7 +44,7 @@
     기준일: '2025'
     이용조건: 출처 국가데이터처 SGIS, 출처표시
   - 저장소: vuski/admdongkor
-    경로: ver20261001/HangJeongDong_ver20261001.geojson (sha256 843ece3a…a605, 2026-12-21 받음)
+    경로: ver20261001/HangJeongDong_ver20261001.geojson (sha256 843ece3a…e605, 2026-12-21 받음)
     기준일: ver20261001
     이용조건: CC BY 4.0
   연구원_계산: code/P032_경계거리.py → lab/board/P032/P032_v2_시각표별_요약.csv·P032_v2_시각표별_동.csv

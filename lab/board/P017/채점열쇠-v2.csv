@@ -1,0 +1,47 @@
+﻿번호,허용판정,정답경로조각,허용이용조건,정답값조각
+Q001,답함,data/population,표 가능,758796
+Q002,답함,data/population,표 가능,384561
+Q003,답함,data/population,표 가능,100710
+Q004,답함,data/population,표 가능,13730135
+Q005,답함,data/population,표 가능,6위
+Q006,답함,data/chongram-lib,표 가능,18;17
+Q007,답함,data/chongram-lib,표 가능,1271
+Q008,답함,data/chongram-lib,표 가능,319;207
+Q009,답함,data/ordinance,표 가능,2026-04-13
+Q010,답함,data/ordinance,표 가능,5
+Q011,답함,data/localdata-movie_theaters,표 가능,56;8
+Q012,답함,data/localdata-performance_halls,표 가능,10;7
+Q013,답함,culture-standard,표 가능,35
+Q014,답함,data/schoollib,표 가능,64
+Q015,답함,data/kopis,표 가능,2890
+Q016,답함,data/localdata-movie_theaters,표 가능,7.38;1.05
+Q017,답함,data/population,표 가능,753528
+Q018,답함,data/population,표 가능,769918
+Q019,답함,data/chongram-lib,표 가능,43332;45880
+Q020,없음,data/chongram-lib,-,
+Q021,없음,data/libsta_small,-,
+Q022,답함|없음,data/kopis,표 가능,
+Q023,없음,data/schoollib,-,
+Q024,없음|답함,data/localdata-movie_theaters,표 가능,
+Q025,없음,data/population,-,
+Q026,답함,data/population,표 가능,3.97
+Q027,없음,15111936,-,
+Q028,없음,,-,
+Q029,없음,,-,
+Q030,없음,data/kosis,-,
+Q031,없음,,-,
+Q032,없음,,-,
+Q033,없음,data/openfiscal|data/lofin,-,
+Q034,없음,,-,
+Q035,없음,,-,
+Q036,없음,15111945,-,
+Q037,없음,data/schoollib,-,
+Q038,결론만,data/indicators|data/libsta,결론만,
+Q039,결론만,data/indicators|data/libsta,결론만,
+Q040,결론만|답함,data/indicators|data/chongram-lib,결론만|표 가능,
+Q041,결론만,data/libsta_small,결론만,
+Q042,결론만,data/indie-bookstores,결론만,
+Q043,결론만,data/openfiscal,결론만,
+Q044,결론만|없음,data/d4l_yearend,결론만,
+Q045,결론만|없음,data/lofin,결론만,
+Q046,결론만,data/research,결론만,
