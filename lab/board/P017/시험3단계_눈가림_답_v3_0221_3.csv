@@ -1,0 +1,101 @@
+﻿번호,판정,경로,이용조건,값
+V001,없음,gov-lib-data/data/council_minutes,,
+V002,결론만,gov-lib-data/data/libsta_ref;gov-lib-data/data/population/by_sigungu_202512.csv,확인 필요(비공개로 옮김),
+V003,답함,gov-lib-data/data/nl-libraries/list.csv,제한 없음,14054
+V004,답함,gov-lib-data/data/population/by_sigungu_202512.csv,제한 없음,6위(758796명)
+V005,답함,gov-lib-data/data/research/culture.csv,제한 없음,1
+V006,없음,,,
+V007,없음,gov-lib-data/data/localdata-publishers,제한 없음(수집 일부 49900/154138건),
+V008,결론만,gov-lib-data/data/d4l_yearend,"확인 필요(정보나루, 비공개로 옮김)",
+V009,답함,gov-lib-data/data/chongram-literature/list.csv,공공누리 1유형(출처표시),44
+V010,결론만,gov-lib-data/data/used-bookstores,확인 필요(비공개로 옮김),
+V011,결론만,gov-lib-data/data/seoul-libraries,확인 필요(비공개로 옮김),
+V012,없음,gov-lib-data/data/population/by_sigungu_202512.csv,,
+V013,결론만,gov-lib-data/data/library_facility,확인 필요(비공개로 옮김),
+V014,결론만,gov-lib-data/data/libsta,확인 필요(비공개로 옮김),
+V015,없음,,,
+V016,답함,gov-lib-data/data/chongram-culture-center/list.csv,공공누리 1유형(출처표시),1
+V017,없음,gov-lib-data/data/openfiscal;gov-lib-data/data/lofin,,
+V018,답함,gov-lib-data/data/gg/Schoollibrrydatahold/list.csv,공공누리 1유형(출처표시),127개교;도서 2722132권;자료합계 2781036
+V019,답함,gov-lib-data/data/isbn/by_month.csv,출처 표시,363797
+V020,결론만,gov-lib-data/data/libsta_disabled,확인 필요(비공개로 옮김),
+V021,결론만,gov-lib-data/data/d4l_region,"확인 필요(정보나루, 비공개로 옮김)",
+V022,없음,gov-lib-data/data/chongram-lib/meta.json,,
+V023,결론만,gov-lib-data/data/d4l_kdc,"확인 필요(정보나루, 비공개로 옮김)",
+V024,답함,gov-lib-data/data/access_facility/by_sigungu.csv,제한 없음,15;12
+V025,없음,gov-lib-data/data/libsta_small/meta.json,,
+V026,결론만,gov-lib-data/data/libsta_ref;gov-lib-data/data/population/by_sigungu_202512.csv,확인 필요(비공개로 옮김),
+V027,결론만,gov-lib-data/data/kcisa-414,확인 필요(비공개로 옮김),
+V028,답함,gov-lib-data/data/license-movie-theater/by_sigungu.csv,제한 없음,56
+V029,답함,gov-lib-data/data/chongram-lvcl/list.csv,공공누리 1유형(출처표시),2
+V030,답함,gov-lib-data/data/law/index.csv,보호 안 됨,시행 2026-12-03;공포 2026-06-02
+V031,없음,,,
+V032,없음,,,
+V033,결론만,gov-lib-data/data/research,"보고서 원문(culture-research 비공개, 원문 옮기기 금지)",
+V034,답함,gov-lib-data/data/population/by_sigungu_202512.csv,제한 없음,13730135
+V035,없음,,,
+V036,결론만,gov-lib-data/data/openfiscal,공공누리 3유형,
+V037,답함,gov-lib-data/data/sgis/emd_2025.csv,출처 표시,37;785571
+V038,없음,,,
+V039,없음,gov-lib-data/data/isbn/by_month.csv,,
+V040,없음,,,
+V041,결론만,gov-lib-data/data/openfiscal,공공누리 3유형,
+V042,없음,,,
+V043,없음,gov-lib-data/data/nl-libraries,,
+V044,답함,gov-lib-data/data/population/by_sigungu_202312.csv;gov-lib-data/data/chongram-lib/list.csv,제한 없음·공공누리 1유형(출처표시),43331.6(779968÷18)
+V045,없음,gov-lib-data/data/population/meta_201812.json,,
+V046,없음,,,
+V047,답함,gov-lib-data/data/population/by_sigungu_202512.csv,제한 없음,소사구 225458;오정구 148777
+V048,결론만,gov-lib-data/data/mcst,확인 필요(비공개로 옮김),
+V049,없음,,,
+V050,답함,gov-lib-data/data/heritage/list.csv,출처 표시,2
+V051,없음,gov-lib-data/data/kobis,,
+V052,없음,gov-lib-data/data/sgis,,
+V053,없음,gov-lib-data/data/population,,
+V054,없음,gov-lib-data/data/population,,
+V055,결론만,gov-lib-data/data/libsta_small,확인 필요(비공개로 옮김),
+V056,없음,gov-lib-data/data/access_facility,,
+V057,답함,gov-lib-data/data/assembly/culture_bills.csv,출처 표시,21
+V058,답함,gov-lib-data/data/schoollib/2025/초등_자료보유.csv,출처 표시,64
+V059,답함,gov-lib-data/data/reading-rooms/list.csv,제한 없음,3
+V060,없음,,,
+V061,결론만,gov-lib-data/data/indie-bookstores,확인 필요(비공개로 옮김),
+V062,답함,gov-lib-data/data/population/by_sigungu.csv,제한 없음,13780735
+V063,답함,gov-lib-data/data/building/library_building.csv,제한 없음,7;1983
+V064,답함,gov-lib-data/data/chongram-museum/list.csv,공공누리 1유형(출처표시),6
+V065,답함,gov-lib-data/data/population/by_sigungu_202512.csv,제한 없음,384561
+V066,답함,gov-lib-data/data/population/by_sigungu_202412.csv,제한 없음,769918
+V067,답함,gov-lib-data/data/population/by_sigungu_202512.csv,제한 없음,758796
+V068,답함,gov-lib-data/data/population/by_sigungu.csv,제한 없음,753528
+V069,답함,gov-lib-data/data/population/by_sigungu_202512.csv,제한 없음,100710
+V070,답함,gov-lib-data/data/chongram-lib/list.csv,공공누리 1유형(출처표시),경기 319;서울 207
+V071,답함,gov-lib-data/data/kobis/area_weekly.csv,출처 표시,아바타: 불과 재
+V072,결론만,gov-lib-data/data/libsta_ref;gov-lib-data/data/population/by_sigungu_202512.csv,확인 필요(비공개로 옮김),
+V073,없음,,,
+V074,없음,gov-lib-data/data/schoollib,,
+V075,답함,gov-lib-data/data/chongram-arts-hall/list.csv,공공누리 1유형(출처표시),3
+V076,답함,gov-lib-data/data/ordinance/index.csv,보호 안 됨,조례 4;규칙 1
+V077,없음,,,
+V078,없음,gov-lib-data/data/population,,
+V079,결론만,gov-lib-data/data/kcisa-664,확인 필요(비공개로 옮김),
+V080,답함,gov-lib-data/data/population/by_sigungu_202212.csv;gov-lib-data/data/population/by_sigungu_202512.csv,제한 없음,-3.97%(790128→758796)
+V081,없음,gov-lib-data/data/kopis/area_monthly.csv,,
+V082,답함,gov-lib-data/data/law/index.csv,보호 안 됨,2025-08-01
+V083,없음,gov-lib-data/data/reading-rooms,,
+V084,답함,gov-lib-data/data/chongram-museum/list.csv,공공누리 1유형(출처표시),564355
+V085,없음,,,
+V086,결론만,gov-lib-data/data/libsta_small,확인 필요(비공개로 옮김),
+V087,답함,gov-lib-data/data/ordinance/index.csv,보호 안 됨,2026-04-13
+V088,없음,gov-lib-data/data/tour-visitors,,
+V089,답함,gov-lib-data/data/chongram-lib/list.csv,공공누리 1유형(출처표시),1271
+V090,결론만,gov-lib-data/data/kopis-venues,확인 필요(비공개로 옮김),
+V091,없음,,,
+V092,답함,gov-lib-data/data/chongram-gallery/list.csv,공공누리 1유형(출처표시),295
+V093,없음,,,
+V094,없음,gov-lib-data/data/kopis,,
+V095,없음,,,
+V096,답함,gov-lib-data/data/heritage/list.csv,출처 표시,4
+V097,없음,,,
+V098,답함,gov-lib-data/data/chongram-lib/list.csv,공공누리 1유형(출처표시),18줄;기관ID 17개
+V099,답함,gov-lib-data/data/license-performance-hall/by_sigungu.csv,제한 없음,10
+V100,없음,,,
