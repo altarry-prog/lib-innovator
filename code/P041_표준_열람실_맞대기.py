@@ -7,8 +7,10 @@ info_v2 — 열람실 좌석 시스템을 통합 API 에 붙인 도서관의 관
 붙이기(열람실자료 한 줄 → 표준 한 줄, 1:1 만 인정. 표준 후보는 LBRRY_SE 가리지 않고 3,627줄 전체):
   판1 엄격  : ctpvNm==CTPRVN_NM, sggNm==SIGNGU_NM, pblibNm==LBRRY_NM (글자 그대로)
   판2 정규화: 시도 같은 집합(아래 SIDO_EQ) + 시군구 같음 + 이름에서 공백·괄호 지우고 끝의 '도서관' 떼고 같음
-  판3 느슨  : 판2 로 안 붙은 줄만. 같은 시도·시군구 안에서 (a) 도로명주소(공백·괄호 뒤 지움) 같음, 또는
-              (b) 정규화 이름 한쪽이 다른 쪽을 포함(3글자 이상). 후보가 정확히 1곳일 때만.
+  판3 느슨  : 같은 시도·시군구 안에서 차례로 — (가) 판2 이름 같음 → 후보가 정확히 1곳이 아니면(0곳이든 2곳 이상이든)
+              (나) 도로명주소(양쪽 다 괄호 안 지우고 공백 지움) 같음 → 또 정확히 1곳이 아니면
+              (다) 정규화 이름 한쪽이 다른 쪽을 포함(정규화 뒤 두 이름 모두 3글자 이상). 정확히 1곳일 때만 붙임.
+              (옛 규칙은 '0곳일 때만 다음 단계'였다 → 202곳. 환경변수 P041_OLD3=1 로 다시 낼 수 있음)
   어느 판이든 표준 한 줄에 열람실자료 두 줄이 붙으면 둘 다 뺌(겹침).
   시군구: 표준 SIGNGU_NM 이 '수원시' 꼴이고 열람실자료 sggNm 이 '장안구' 꼴이면 같지 않음 →
           판2·3 에서는 열람실자료 lclgvNm 의 둘째 마디(예 '경기도 수원시 장안구' → '수원시')도 같은 것으로 본다.
@@ -20,6 +22,8 @@ info_v2 — 열람실 좌석 시스템을 통합 API 에 붙인 도서관의 관
   엇갈림 : 그 밖
 """
 import sys, csv, gzip, re, collections, os
+
+OLD3 = os.environ.get('P041_OLD3') == '1'
 
 SIDO_EQ = {'전라남도': {'전라남도', '전남광주통합특별시'}, '광주광역시': {'광주광역시', '전남광주통합특별시'}}
 
@@ -95,10 +99,12 @@ def main():
                 base = [j for j, s in enumerate(std) if sido_ok(r['ctpvNm'], s['CTPRVN_NM']) and s['SIGNGU_NM'] in ss]
                 n = nname(r['pblibNm'])
                 c = [j for j in base if nname(std[j]['LBRRY_NM']) == n]
-                if level == 3 and not c:
+                # 판3(2026-12-22 03:21 고침, C041-05): 단계마다 후보가 '정확히 1곳'이 아니면(0곳이든 2곳 이상이든) 다음 단계로.
+                #   OLD3=1 이면 옛 규칙(0곳일 때만 다음 단계로 → 202곳, C041-02).
+                if level == 3 and (not c if OLD3 else len(c) != 1):
                     a = naddr(r['pblibRoadNmAddr'])
                     c = [j for j in base if a and naddr(std[j]['RDNMADR']) == a]
-                    if not c:
+                    if (not c if OLD3 else len(c) != 1):
                         c = [j for j in base if len(n) >= 3 and (n in nname(std[j]['LBRRY_NM']) or (len(nname(std[j]['LBRRY_NM'])) >= 3 and nname(std[j]['LBRRY_NM']) in n))]
             if len(c) == 1:
                 res[i] = c[0]
