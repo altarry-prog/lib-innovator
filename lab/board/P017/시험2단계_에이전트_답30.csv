@@ -1,0 +1,31 @@
+﻿번호,판정,경로,이용조건,값,기준일,메모
+Q002,답함,gov-lib-data/data/population/by_sigungu_202512.csv,"표 가능(제한 없음, 출처 행안부)","384,561명",2025-12,시군구=부천시 원미구 행 totNmprCnt
+Q004,답함,gov-lib-data/data/population/by_sigungu_202512.csv,표 가능(제한 없음),"13,730,135명(시·군 31곳)",2025-12,시군구 이름에 빈칸 있는 구 행 제외
+Q005,답함,gov-lib-data/data/population/by_sigungu_202512.csv,표 가능(제한 없음),6위,2025-12,"수원·용인·고양·화성·성남 다음, 구 행 제외"
+Q006,답함,gov-lib-data/data/chongram-lib/list.csv,표 가능(공공누리 1유형),"18줄, 기관ID 17개",2023 실적(2024 발행),instAddr 에 부천; 줄≠기관
+Q008,답함,gov-lib-data/data/chongram-lib/list.csv,표 가능(공공누리 1유형),"경기 319, 서울 207",2023 실적,"sggCd 앞 두 자리 41/11, instAddr 앞 두 글자와도 같음"
+Q009,답함,gov-lib-data/data/ordinance/index.csv,표 가능(보호 안 됨),"2026-04-13 (일부개정, 조례 제4309호)",수집 2026-12-21,시행규칙(2023-10-23)과 섞지 않기
+Q012,답함,gov-lib-data/data/localdata-performance_halls/list.csv,"표 가능(제한 없음, 출처 행안부 인허가)",인허가 영업중 10건 / 도로명주소 8 / 건물 7,수집 2026-12-08,부천 12줄 중 직권말소1·폐업1
+Q014,답함,gov-lib-data/data/schoollib/2025/초등_자료보유.csv,표 가능(출처 표시 학교알리미),"64개교(줄 64, 학교코드 64)",2025 공시(수집 2026-12),JU_ORG_NM=경기도부천교육지원청
+Q016,답함,gov-lib-data/data/localdata-movie_theaters/list.csv + data/population/by_sigungu_202512.csv,표 가능(제한 없음),인허가 7.38건 / 건물 1.05곳 (10만 명당),시설 수집 2026-12-03 / 인구 2025-12,"56건·건물 8 ÷ 758,796; 기준월 다름"
+Q017,답함,gov-lib-data/data/population/by_sigungu.csv,표 가능(제한 없음),"753,528명",2026-10,"저장소의 최신 월. ""현재""는 아님을 밝힘"
+Q019,답함,gov-lib-data/data/chongram-lib/list.csv + data/population/by_sigungu_202312.csv,표 가능(1유형+제한 없음),"18줄로 43,332명 / 기관ID 17로 45,880명",2023-12 / 2023 실적,
+Q021,없음,gov-lib-data/data/libsta_small/meta.json,-,,2022·2024만,2025 는 원천이 안 줌(HTTP 400). 있는 해도 비공개로 옮김 → 숫자 공개 불가
+Q022,없음,gov-lib-data/data/kopis/area_monthly.csv,표 가능(출처 표시 KOPIS),연간 값 없음. 1~11월 합만 가능(값 생략),2026-11까지,부분 답: 11개월 합은 계산 가능
+Q023,없음,gov-lib-data/data/schoollib/,-,,2024~2026 폴더만,2023학년도 폴더 없음
+Q027,없음,culture-files/data/15111936,-,,2023-01-13,색인 건수 0(정리본 없음). 원본 받아야 함
+Q029,없음,gov-lib-data/catalog/all_index.json,-,,,"도서관별 일 방문자 자료 없음(색인 ""방문"" 54건 중 해당 없음)"
+Q031,없음,gov-lib-data/catalog/all_index.json,-,,,색인에 독서율·독서실태 0건
+Q032,없음,gov-lib-data/catalog/all_index.json,-,,,색인에 연봉·급여 0건
+Q033,없음,gov-lib-data/data/openfiscal/meta.json; data/lofin/meta.json,-,,,열린재정은 중앙 예산. lofin 접속 안 됨
+Q035,없음,gov-lib-data/catalog/coverage.md,-,,,"개인 단위 연결 자료 없음, 인과 못 구함"
+Q036,없음,culture-files/data/15111945,-,,2023-01-18,"색인 상태 성공(원본만), 정리본 없음"
+Q037,없음,gov-lib-data/data/schoollib/2025/초등_운영현황.csv,-,,2025,사서교사 칸 없음; LBRRY_CRQFC_RET_STAFF_FGR 는 자격 보유 직원 수(추정)
+Q038,결론만,gov-lib-data/data/indicators/by_sigungu.csv; data/libsta/meta.json,결론만(원천 libsta 비공개로 옮김),(숫자 안 씀),2025,출처만
+Q039,결론만,gov-lib-data/data/indicators/by_sigungu.csv; data/libsta/meta.json,결론만(원천 libsta 비공개로 옮김),(숫자 안 씀),2025,
+Q040,답함,gov-lib-data/data/chongram-lib/list.csv + data/population/by_sigungu_202312.csv,표 가능(1유형+제한 없음),여주시(총람 2023 기준),2023 실적 / 2023-12,libsta 2025 기준은 결론만. 총람 기준으로 답함
+Q041,결론만,gov-lib-data/data/libsta_small/meta.json,결론만(비공개로 옮김),(숫자 안 씀),2024,
+Q042,결론만,gov-lib-data/data/indie-bookstores/meta.json,결론만(비공개로 옮김),(숫자 안 씀),수집 2026-12-15,
+Q043,결론만,gov-lib-data/data/openfiscal/meta.json,"결론만(공공누리 3유형, 변경금지)",(합계 재가공 안 함),2025,원값만 출처와 함께
+Q044,결론만,gov-lib-data/data/d4l_yearend/meta.json,"결론만(정보나루 집계, 비공개로 옮김)",(목록 안 씀),2026-01~11,
+Q045,없음,gov-lib-data/data/lofin/meta.json,-,,,접속 안 됨+비공개로 옮김 → 값 없음
