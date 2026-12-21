@@ -1,0 +1,47 @@
+﻿번호,판정,경로,이용조건,값,기준일,메모
+Q001,답함,gov-lib-data/data/population/by_sigungu_202512.csv,"표 가능(제한 없음, 출처 행정안전부 주민등록 인구통계)","758,796명",2025-12,부천시 행 총인구
+Q002,답함,gov-lib-data/data/population/by_sigungu_202512.csv,"표 가능(제한 없음, 출처 행정안전부 주민등록 인구통계)","384,561명",2025-12,부천시 원미구 행
+Q003,답함,gov-lib-data/data/population/by_sigungu_202512.csv,"표 가능(제한 없음, 출처 행정안전부 주민등록 인구통계)","100,710명",2025-12,부천시 행 male/feml 0·10세대 합
+Q004,답함,gov-lib-data/data/population/by_sigungu_202512.csv,"표 가능(제한 없음, 출처 행정안전부 주민등록 인구통계)","13,730,135명",2025-12,경기도 시군 31행(구 행 제외) 합
+Q005,답함,gov-lib-data/data/population/by_sigungu_202512.csv,"표 가능(제한 없음, 출처 행정안전부 주민등록 인구통계)",6위,2025-12,시 단위 31행 정렬: 수원·용인·고양·화성·(5위)·부천
+Q006,답함,gov-lib-data/data/chongram-lib/by_sigungu.csv,"표 가능(공공누리 1유형, 출처 문화기반시설총람)",18곳,2023(2024년 발행판),list.csv 주소 부천 18줄과 일치
+Q007,답함,gov-lib-data/data/chongram-lib/list.csv,"표 가능(공공누리 1유형, 출처 문화기반시설총람)","1,271줄",2023(2024년 발행판),meta 건수 1271/원천전체 1271
+Q008,답함,gov-lib-data/data/chongram-lib/by_sigungu.csv,"표 가능(공공누리 1유형, 출처 문화기반시설총람)","경기 319곳, 서울 207곳",2023(2024년 발행판),"by_sigungu 시도 합(주소 첫 낱말 기준은 경기도 318+경기 1, 서울 206)"
+Q009,답함,gov-lib-data/data/ordinance/index.csv,표 가능(자치법규 공공저작물),"2026-04-13(일부개정, 공포번호 4309)",2026-12-21 수집,index.csv 부천시 시립도서관 운영 조례 행
+Q010,답함,gov-lib-data/data/ordinance/index.csv,표 가능(자치법규 공공저작물),5건(조례 4·규칙 1),2026-12-21 수집,시립도서관 운영 조례·시행규칙·독서문화진흥·작은도서관 지원·해밀도서관; 이름 검색 수집이라 이름에 없는 것은 빠짐
+Q011,답함,gov-lib-data/data/localdata-movie_theaters/list.csv,"표 가능(제한 없음, 출처 행안부 인허가)","인허가 56건(상영관·관 단위), 장소 8곳",2026-12-03 수집,영업/정상만; 도로명 주소+건물번호로 장소 묶음(CGV 4·롯데 2·메가박스 1·만화영화상영관 1). by_sigungu 100은 폐업 포함
+Q012,답함,gov-lib-data/data/localdata-performance_halls/list.csv,"표 가능(제한 없음, 출처 행안부 인허가)","인허가 10건, 장소 7곳",2026-12-08 수집,영업/정상만; 아트센터·시민회관·복사골문화센터가 각 2건. by_sigungu 12는 폐업 포함
+Q013,없음,,-,,,전국도서관표준데이터는 culture-standard data/lbrry 에 있고 gov-lib-data 에는 없음(색인 확인). 총람 18줄과 비교 불가
+Q014,답함,gov-lib-data/data/schoollib/2025/초등_자료보유.csv,표 가능(학교알리미 출처표시 후 자유 이용),64줄,2025학년도 공시(2026-12-18 수집),JU_ORG_NM=경기도부천교육지원청 64줄(부천 글자 포함 65줄 중 1줄은 익산)
+Q015,답함,gov-lib-data/data/kopis/area_monthly.csv,"표 가능(KOPIS 이용약관, 출처 표시)","2,890건",2024-01~12,지역=경기 12달 공연건수 합(월별 합이라 여러 달 걸친 공연은 중복될 수 있음)
+Q016,답함,gov-lib-data/data/localdata-movie_theaters/list.csv; gov-lib-data/data/population/by_sigungu_202512.csv,"표 가능(제한 없음, 출처 행안부 인허가)","상영관(인허가) 56건 기준 7.38개, 장소 8곳 기준 1.05곳 /10만 명","인허가 2026-12-03 수집, 인구 2025-12","56/758,796×10만; 8/758,796×10만. 2026-10 인구(753,528)로 하면 7.43·1.06"
+Q017,답함,gov-lib-data/data/population/by_sigungu.csv,"표 가능(제한 없음, 출처 행정안전부 주민등록 인구통계)","753,528명",2026-10,최신 파일 statsYm=202610
+Q018,답함,gov-lib-data/data/population/by_sigungu_202412.csv,"표 가능(제한 없음, 출처 행정안전부 주민등록 인구통계)","769,918명",2024-12,연말 기준
+Q019,답함,gov-lib-data/data/chongram-lib/by_sigungu.csv; gov-lib-data/data/population/by_sigungu_202312.csv,"표 가능(공공누리 1유형, 출처 문화기반시설총람)","약 43,332명/관",2023,"779,968명 ÷ 18관"
+Q020,없음,gov-lib-data/data/chongram-lib/meta.json,-,,,pblshYr=2025·2026 원천 빈 응답; 있는 것은 2023 기준(18곳)
+Q021,없음,gov-lib-data/data/libsta_small/meta.json,-,,,2025년은 원천 미제공(HTTP 400); 2022·2024만 있음(그것도 비공개로 옮김)
+Q022,없음,gov-lib-data/data/kopis/area_monthly.csv,-,,,"2026-11까지만 있어 연간 값 없음(1~11월 합 2,915건은 참고)"
+Q023,없음,gov-lib-data/data/schoollib/meta.json,-,,,"학교알리미 최근 3년(2024~2026)만 수집, 2023 없음"
+Q024,없음,gov-lib-data/data/localdata-movie_theaters/list.csv,-,,,2026-12 수집 시점 상태만 있음; 2025-12-31 시점 값은 인허가·폐업일로 재구성해야 해 확정 못함
+Q025,없음,gov-lib-data/data/population/meta_201812.json,-,,,201812 수집 상태 실패(받은 줄 0); 2022-12부터만 있음
+Q026,답함,gov-lib-data/data/population/by_sigungu_202212.csv; gov-lib-data/data/population/by_sigungu_202512.csv,"표 가능(제한 없음, 출처 행정안전부 주민등록 인구통계)","-3.97% (790,128→758,796명)","2022-12, 2025-12",(758796-790128)/790128
+Q027,결론만,gov-lib-data/data/libsta/meta.json,결론만(meta.json 비공개로 옮김),국가도서관통계 도서관별 대출 자료는 있으나 공개 저장소에서 빠져 숫자는 싣지 않음,2023 실적,libsta 2023/ 폴더 비공개로 옮김(정보나루 도서관별 집계도 공개 금지)
+Q028,없음,,-,,,만족도 조사 자료 없음
+Q029,없음,,-,,,일별 방문자 자료 없음
+Q030,없음,gov-lib-data/data/kosis/tables.csv,-,,,"추계인구(시/군/구) 표 이름만 목록에 있고 본문은 공개 저장소에 없음, 값 미확인"
+Q031,없음,gov-lib-data/data/kosis/tables.csv,-,,,"국민독서실태조사는 권역·지역 단위, 시군구 독서율 없음"
+Q032,없음,,-,,,사서 보수 자료 없음
+Q033,없음,,-,,,"2027 부천 예산안 없음(openfiscal은 중앙정부, lofin 접속 안 됨)"
+Q034,없음,,-,,,주차 대수 칸 없음
+Q035,없음,,-,,,인과를 답할 자료·설계 없음(학업성취 자료 없음)
+Q036,없음,,-,,,인구는 시군구 단위만; 1km 배후인구 없음
+Q037,없음,gov-lib-data/data/schoollib/2025/초등_운영현황.csv,-,,,사서교사를 따로 가르는 칸 없음(자격 인력 수 칸 LBRRY_CRQFC_* 만 있음)
+Q038,결론만,gov-lib-data/data/libsta/meta.json,결론만(meta.json 비공개로 옮김),국가도서관통계 2025 결과표로 계산할 수 있으나 숫자는 싣지 않음,2025 실적,libsta·library_facility 비공개로 옮김
+Q039,결론만,gov-lib-data/data/libsta/meta.json,결론만(meta.json 비공개로 옮김),국가도서관통계 2025 장서로 계산 가능하나 숫자는 싣지 않음,2025 실적,libsta 2025/ 비공개로 옮김
+Q040,답함,gov-lib-data/data/chongram-lib/by_sigungu.csv; gov-lib-data/data/population/by_sigungu_202312.csv,"표 가능(공공누리 1유형, 출처 문화기반시설총람)","여주시(10만 명당 약 6.99곳, 8곳/114,412명)",2023,경기 31시군; 2위 가평군 6.42
+Q041,결론만,gov-lib-data/data/libsta_small/meta.json,결론만(meta.json 비공개로 옮김),2024 작은도서관 통계는 있으나 비공개로 옮겨 순위 숫자는 싣지 않음,2024 실적,libsta_small 2024/·by_sigungu 비공개로 옮김
+Q042,결론만,gov-lib-data/data/indie-bookstores/meta.json,결론만(meta.json 비공개로 옮김),전국 독립서점 327건 자료는 있으나 시군구 집계는 비공개로 옮겨 순위는 싣지 않음,2026-12-15 수집,"by_sigungu.csv 비공개로 옮김, 공개 저장소엔 meta만"
+Q043,결론만,gov-lib-data/data/openfiscal/focus.csv,"결론만(공공누리 3유형, 변경금지)",열린재정 2025 문체부 세부사업 중 도서관 관련 줄(48줄)이 있으나 합계는 가공값이라 싣지 않음,2025,공공누리 3유형
+Q044,없음,gov-lib-data/data/d4l_yearend,-,,,2026 대출은 2026-11-30까지만이고 정보나루 집계는 비공개(공개 금지)
+Q045,없음,gov-lib-data/data/lofin/meta.json,-,,,"상태 ""접속 안 됨""(지방재정365 해외 접속 불가); 파일도 비공개로 옮김"
+Q046,없음,gov-lib-data/data/research/,-,,,"research는 목록(제목·주소)만, 보고서 본문·결론 없음"
