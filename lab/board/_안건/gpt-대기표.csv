@@ -1,88 +1,71 @@
-문제,주장id,기다리기시작,기다린시간_h(기준 2026-12-22 05:00),원천저장소,주장_첫40자
-P010,C010-12,2026-12-21 23:00,6.0,"culture-standard·gov-lib-data data/lbrry/latest.csv.gz, data/lifelong-","v3 점수표(234곳)에서 합계 8.0 은 안성시 1곳, 7.0 이상은 "
-P033,C033-01,2026-12-22 00:00,5.0,gov-lib-data data/localdata-movie_theaters/list.csv (; gov-lib-data data/population/by_sigungu_202512.csv (m,"인허가 4업종의 전국 ""건수÷장소 수""(영업상태 대분류 SALS_STTS"
-P033,C033-02,2026-12-22 00:00,5.0,gov-lib-data data/localdata-movie_theaters/list.csv (,"부천시(주소 둘째 낱말 부천시, 영업/정상) 인허가 건수/장소 넓은판/장"
-P033,C033-03,2026-12-22 00:00,5.0,"gov-lib-data data/localdata-movie_theaters/list.csv (; gov-lib-data data/population/by_sigungu_202512.csv (m; gov-lib-data data/chongram-lib, chongram-museum, chon",P003 6종 지수 idx6(총람 공공도서관·박물관·미술관·문예회관은 s
-P033,C033-04,2026-12-22 00:00,5.0,gov-lib-data data/localdata-movie_theaters/list.csv (; gov-lib-data data/population/by_sigungu_202512.csv (m,영화상영관을 뺀 5종 지수 idx5(C033-03 과 같은 방법)에서 부
-P033,C033-05,2026-12-22 00:00,5.0,gov-lib-data data/localdata-movie_theaters/list.csv (; gov-lib-data data/population/by_sigungu_202512.csv (m,"영업 거르기를 대분류(SALS_STTS_NM=영업/정상, 공연장 1,87"
-P035,C035-01,2026-12-22 00:00,5.0,"gov-lib-data (공개) data/building/library_building.csv, data",gov-lib-data data/building/library_build
-P035,C035-03,2026-12-22 00:00,5.0,"gov-lib-data (공개) data/g2b_culture/works.csv, data/g2b_cul",gov-lib-data data/g2b_culture/works.csv 
-P035,C035-04,2026-12-22 00:00,5.0,gov-lib-data (공개) data/g2b_culture/works.csv,"C035-03 의 32,366계약에서 code/P035_공사계약.py 머"
-P035,C035-05,2026-12-22 00:00,5.0,"gov-lib-data (공개) data/g2b_culture/works.csv, data/buildin",C035-04 엄격판에서 계약기관 이름 또는 수요기관 이름에 '부천'이 
-P037,C037-01,2026-12-22 00:00,5.0,"lib-innovator lab/board/P*/*-gpt.md (커밋 시각 2026-12-21; lib-innovator lab/board/P037/gpt판정_표.csv(손으로 만든 판정 표),",2026-12-21 하루 main 에 들어온 gpt(아스트라) 글 중 l
-P037,C037-02,2026-12-22 00:00,5.0,"lib-innovator lab/board/P037/gpt판정_표.csv (다름세부·다름뒤 칸),",C037-01 의 첫 판정 또는 마지막 판정에서 한 번이라도 '다름'이 
-P037,C037-03,2026-12-22 00:00,5.0,lib-innovator lab/board/P037/gpt판정_표.csv (정의부족유형·고친뒤·고,C037-01 에서 다름 또는 확인 못 함-정의 부족이 난 주장 14개의
-P037,C037-04,2026-12-22 00:00,5.0,"lib-innovator lab/board/P001/2026-12-21-2-gpt.md, P010",같은 날 gpt 글이 먼저 계산한 값을 연구실이 나중에 새 주장으로 만든
-P038,C038-02,2026-12-22 00:00,5.0,gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|,"schoollib 이용현황(공시 2024·2025·2026, 초·중·고,"
-P038,C038-04,2026-12-22 00:00,5.0,gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|,C038-03 패널에서 엄격판 사서 있음 = 운영현황 LBRRY_CRQF
-P038,C038-05,2026-12-22 00:00,5.0,gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|,schoollib 초·중·고 운영현황을 합쳐 SCHUL_CODE 로 중복
-P014,C014-18,2026-12-22 01:00,4.0,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv","(C014-13 을 격자 없는 경계 방식·연결 규칙 명시로 다시 씀, c"
-P014,C014-19,2026-12-22 01:00,4.0,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv","(추정, 면적 균등 가정, code/P014_분관쌍.py) T=1.5km"
-P017,C017-16,2026-12-22 01:00,4.0,"lib-innovator lab/board/P017/시험질문-v3.csv, lab/board/P0",눈가림 응시 1회째(v3): 새로 띄운 Opus 5.5 에이전트 1명이 
-P023,C023-21,2026-12-22 01:00,4.0,gov-lib-data data/ordinance/index.csv · text/,C023-20 의 받는 조항(본문 공백을 하나로 줄임)에서 '받은 자료를
-P028,C028-04,2026-12-22 01:00,4.0,gov-lib-data data/assembly/culture_bills.csv·summarie,C028-01 의 63건(법률안 이름이 정규식 ^(도서관법|작은도서관 진
-P028,C028-05,2026-12-22 01:00,4.0,gov-lib-data data/assembly/culture_bills.csv·summarie,C028-04 의 48건을 요약에서 '누가(주어) 무엇을 하여야 한다/할
-P028,C028-06,2026-12-22 01:00,4.0,gov-lib-data data/assembly/culture_bills.csv·summarie,culture_bills.csv 와 summaries.csv 를 BILL
-P028,C028-07,2026-12-22 01:00,4.0,gov-lib-data data/assembly/culture_bills.csv·summarie,"culture_bills.csv 3028건(문화 분야 의원발의, 20~2"
-P036,C036-02,2026-12-22 01:00,4.0,gov-lib-data data/chongram-lib/list.csv; data/populat,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
-P036,C036-03,2026-12-22 01:00,4.0,gov-lib-data data/chongram-lib/list.csv,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
-P036,C036-04,2026-12-22 01:00,4.0,gov-lib-data data/chongram-lib/list.csv,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
-P036,C036-05,2026-12-22 01:00,4.0,gov-lib-data data/chongram-lib/list.csv,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
-P036,C036-06,2026-12-22 01:00,4.0,gov-lib-data data/chongram-lib/list.csv,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
-P036,C036-07,2026-12-22 01:00,4.0,gov-lib-data data/chongram-lib/list.csv; data/populat,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
-P038,C038-06,2026-12-22 01:00,4.0,gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|,schoollib 공시 2024·2025·2026 초·중·고 운영현황+이
-P038,C038-07,2026-12-22 01:00,4.0,gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|,"C038-06 표본, 학교급별, y=LBRRY_LN_DTA_FGR/LYR"
-P038,C038-08,2026-12-22 01:00,4.0,gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|,"C038-06 표본·학교급별로, 계속 없음 학교 안에서 실제 생김 수(초"
-P039,C039-01,2026-12-22 01:00,4.0,"gov-lib-data data/ordinance/index.csv, data/ordinance",gov-lib-data data/ordinance/index.csv(20
-P039,C039-02,2026-12-22 01:00,4.0,"gov-lib-data data/law/도서관법/20261029_285639.md, data/l",도서관법 2026-04-28 공포(제21588호)·2026-10-29 시
-P039,C039-03,2026-12-22 01:00,4.0,gov-lib-data data/ordinance/text/,C039-01 의 191개 조례 본문(머리 --- … --- 와 '## 
-P039,C039-04,2026-12-22 01:00,4.0,"gov-lib-data data/ordinance/text/, data/law/도서관법/2026",C039-01 의 191개 조례 본문(C039-03 과 같은 범위)에서 
-P039,C039-05,2026-12-22 01:00,4.0,gov-lib-data data/ordinance/text/경기도/부천시/조례/부천시 작은도서관,"부천시 작은도서관 지원 조례(index 공포 2024-06-03, 부칙 "
-P040,C040-01,2026-12-22 01:00,4.0,"gov-lib-data data/subway_timetable/bucheon.json, meta",(알려진 값 재현) gov-lib-data data/subway_time
-P040,C040-03,2026-12-22 01:00,4.0,gov-lib-data data/subway_timetable/bucheon.json; culture-standard data/lbrry/latest.csv.gz,"(시간표상 계산, 열차 수 기준) C040-02 의 3곳에서 같은 9시간"
-P010,C010-16,2026-12-22 02:21,2.6,"culture-standard data/lbrry/latest.csv.gz, data/lifelong-; gov-lib-data data/building/library_building.csv (meta",디오라마 확산 점수표 v3 현재 값: 분모 234곳에서 합계 8.0 은 
-P014,C014-21,2026-12-22 02:21,2.6,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv","(C014-20 과 같은 정의, 동마다 한 점) 후보 동 37개 순위. "
-P014,C014-22,2026-12-22 02:21,2.6,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv","(추정, 면적 균등 가정, code/P014_분관쌍.py 를 T=1000"
-P017,C017-17,2026-12-22 02:21,2.6,"lib-innovator lab/board/P017/시험질문-v3.csv, lab/board/P0",눈가림 응시 1~3회째(v3) 저장된 답 파일 3개 lab/board/P
-P033,C033-06,2026-12-22 02:21,2.6,"gov-lib-data data/localdata-performance_halls/list.cs; gov-lib-data data/population/by_sigungu_202512.csv (m; gov-lib-data data/chongram-lib, chongram-museum, chon",P003 6종 문화시설 지수 idx6 에서 부천시(경기)는 비교군 14곳
-P033,C033-07,2026-12-22 02:21,2.6,"gov-lib-data data/localdata-performance_halls/list.cs; gov-lib-data data/population/by_sigungu_202512.csv (m; gov-lib-data data/chongram-lib, chongram-museum, chon",영화상영관을 뺀 5종 지수 idx5(C033-06 의 지수에서 영화상영관
-P033,C033-08,2026-12-22 02:21,2.6,gov-lib-data data/localdata-performance_halls/list.cs,셋째 장소 판으로 좌표 열쇠는 만들 수 없다: gov-lib-data 인
-P033,C033-09,2026-12-22 02:21,2.6,"gov-lib-data data/localdata-performance_halls/list.cs; gov-lib-data data/chongram-lib, chongram-museum, chon","gov-lib-data 인허가 박물관및미술관(list.csv 1,270줄"
-P035,C035-06,2026-12-22 02:21,2.6,"gov-lib-data (공개) data/g2b_culture/works.csv, data/g2b_cul",C035-04 를 정의를 모두 적어 다시 낸 것(값 같음). 원천 gov
-P035,C035-07,2026-12-22 02:21,2.6,"gov-lib-data (공개) data/g2b_culture/works.csv, data/buildin; culture-standard (공개) data/lbrry/latest.csv.gz (LBRRY_SE=공공도서관",시군구 단위 비교. 사업 = C035-06 엄격판 5억 원 이상 266사
-P035,C035-08,2026-12-22 02:21,2.6,"gov-lib-data (공개) data/g2b_culture/works.csv, data/buildin; culture-standard (공개) data/lbrry/latest.csv.gz",부천의 자리(C035-07 규칙·표). 경기 부천시: 표준데이터 공공도서
-P041,C041-01,2026-12-22 02:21,2.6,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/reading-rooms/list.csv,"(알려진 값 재현과 붙이기) 표준 3,627줄(meta 3,627)·그중"
-P041,C041-03,2026-12-22 02:21,2.6,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/reading-rooms/list.csv,(C032-06 과 잇기) 느슨판으로 붙은 곳 중 표준 LBRRY_SE=
-P041,C041-04,2026-12-22 02:21,2.6,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/reading-rooms/list.csv; gov-lib-data data/ordinance/text/경기도/부천시/규칙/ 부천시 시립도서,(부천) 열람실자료에 있는 부천 3관(북부·송내·한울빛)은 모두 엄격판으
-P014,C014-23,2026-12-22 03:21,1.6,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv; 부천시립도서관 누리집 이용시간 표(자료실판 시간, C032-01 과 같음 code/P032_경계거리.py 의 BCL_WK(손으로 옮긴 표, cod","(시간표상 계산, 운영 권고 아님, code/P014_세수단.py 기본 "
-P014,C014-24,2026-12-22 03:21,1.6,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv; 부천시립도서관 누리집 이용시간 표(자료실판 시간, C032-01 과 같음 code/P032_경계거리.py 의 BCL_WK(손으로 옮긴 표, cod","(민감도, 시간표상 계산, code/P014_세수단.py) C014-20"
-P014,C014-25,2026-12-22 03:21,1.6,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv; 부천시립도서관 누리집 이용시간 표(자료실판 시간, C032-01 과 같음 code/P032_경계거리.py 의 BCL_WK(손으로 옮긴 표, cod","(C014-20 문구 고침, 값은 같음) C014-20 의 열람실판 “6"
-P017,C017-18,2026-12-22 03:21,1.6,"gov-lib-data data/gg/Schoollibrrydatahold/list.csv·me; lib-innovator lab/board/P017/시험질문-v3.csv, code/P017_열쇠","정답 열쇠 v3.1(lab/board/P017/시험질문-v3.1.csv,"
-P017,C017-19,2026-12-22 03:21,1.6,"lib-innovator lab/board/P017/시험질문-v3.csv, lab/board/P0",저장된 눈가림 답 3개(lab/board/P017/시험3단계_눈가림_답_
-P038,C038-09,2026-12-22 03:21,1.6,gov-lib-data data/gg/Schoollibrryopert/list.csv; gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|,경기데이터드림 학교도서관 운영현황(gov-lib-data data/gg/
-P038,C038-10,2026-12-22 03:21,1.6,gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|,"C038-06 표본(8,913곳), D=LBRRY_CRQFC_RET_ST"
-P038,C038-11,2026-12-22 03:21,1.6,gov-lib-data data/schoollib/<2024|2025|2026>/<초등|중학교|; gov-lib-data data/unified/by_sigungu.csv (자료id libsta,C038-06 표본 학교의 ADRCD_CD 앞 5자리를 시군구코드로(by
-P041,C041-06,2026-12-22 03:21,1.6,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/reading-rooms/list.csv,"(C041-03 대체, C041-05 판3) 붙은 곳 중 표준 LBRRY"
-P041,C041-07,2026-12-22 03:21,1.6,"gov-lib-data data/ordinance/index.csv, data/ordinance",(조례에 방별 시각이 있나) gov-lib-data data/ordina
-P041,C041-08,2026-12-22 03:21,1.6,"gov-lib-data data/ordinance/index.csv, data/ordinance; culture-standard data/lbrry/latest.csv.gz",(조례 방별 시각 × 표준) C041-07 의 따로 적은 35곳 중 표준
-P042,C042-01,2026-12-22 03:21,1.6,gov-lib-data data/dg/15142580-4-rlt-rdrm-info-v2/list; gov-lib-data data/dg/15142580-2-info-v2/list.csv,"(알려진 값 재현·장면 고정) 좌석자료 289줄·lclgvNm 46곳, "
-P042,C042-02,2026-12-22 03:21,1.6,gov-lib-data data/dg/15142580-4-rlt-rdrm-info-v2/list,"(그 시각 좌석 이용률, 공통 정의) 2026-12-01(화) 20:24"
-P042,C042-03,2026-12-22 03:21,1.6,gov-lib-data data/dg/15142580-4-rlt-rdrm-info-v2/list; gov-lib-data data/dg/15142580-2-info-v2/list.csv,"(운영 판정과 자료 품질 신호, 공통 정의) 분석 방 253 중 관정보 "
-P042,C042-04,2026-12-22 03:21,1.6,gov-lib-data data/dg/15142580-4-rlt-rdrm-info-v2/list,"(부천, 공통 정의) 장면에 든 부천 관은 북부·송내·한울빛 3관 9방("
-P044,C044-01,2026-12-22 03:21,1.6,culture-standard data/lbrry/latest.csv.gz,"전국도서관표준데이터 LBRRY_SE=공공도서관 1,452줄의 CLOSE_"
-P044,C044-02,2026-12-22 03:21,1.6,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/population/by_sigungu_202512.csv,"C044-01 의 풀기로, 공공도서관을 시군구로 묶으면(열쇠 = CTPR"
-P044,C044-03,2026-12-22 03:21,1.6,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/population/by_sigungu_202512.csv,"(넓은판, 같은 주) C044-02 와 같은 묶기·175곳에서, 일부 주"
-P044,C044-04,2026-12-22 03:21,1.6,culture-standard data/lbrry/latest.csv.gz,(알려진 값 재현) C044-01 풀기로 경기도 부천시 공공도서관 16관
-P014,C014-26,2026-12-22 04:21,0.7,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv","(시간표상 계산, 운영 권고 아님, 수요 아님, code/P014_세수단"
-P014,C014-27,2026-12-22 04:21,0.7,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv; 부천시립도서관 누리집 이용시간 표(자료실판 시간, C032-01 과 같음 code/P014_세수단.py 의 BCL_WK(손으로 옮긴 표)","(C014-26 과 모든 정의 같고, 밤 시각만 자료실판=C032-01 "
-P014,C014-28,2026-12-22 04:21,0.7,"vuski/admdongkor (공개, raw 주소로 받음, sha256 ver20261001/HangJeongDong_ver20261001.ge; culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv; 부천시립도서관 누리집 이용시간 표(자료실판 시간, C032-01 과 같음 code/P014_세수단.py 의 BCL_WK(손으로 옮긴 표)","(민감도, C014-26·27 정의 그대로, 후보점 격자만 바꿈: EPS"
-P038,C038-15,2026-12-22 04:21,0.7,"gov-lib-data data/gg/Schoollibrryopert/list.csv, data; gov-lib-data data/schoollib/2025/<초등|중학교|고등학교|특수|각종>_; e-나라지표 학교도서관 현황(교육통계연보) 2025 11,883 — 03",경기 패널 만들기와 공식 값 견주기. (가) gov-lib-data da
-P038,C038-16,2026-12-22 04:21,0.7,"gov-lib-data data/gg/Schoollibrryopert/list.csv, data","C038-15 (가) 패널(초·중·고, EXCLSN_YN=N)에서 STD"
-P038,C038-17,2026-12-22 04:21,0.7,"gov-lib-data data/gg/Schoollibrryopert/list.csv, data",경기 묶어 쌓기 사건 연구. 패널 = C038-15 (가). D_t = 
-P041,C041-10,2026-12-22 04:21,0.7,"culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/reading-rooms/list.csv (C041-05 명단; gov-lib-data data/ordinance/index.csv, data/ordinance","(C032-06 가르기, code/P041_C032-06_가르기.py 규"
-P041,C041-11,2026-12-22 04:21,0.7,"culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/reading-rooms/list.csv, data/ordina","(두 증거가 서로 맞나, C041-10 정의) 열람실 통합자료(Y)와 조"
-P041,C041-12,2026-12-22 04:21,0.7,culture-standard data/lbrry/latest.csv.gz,"(표본 치우침, C041-10 정의) 맞댄 289줄의 시도별 몫(맞댄/모"
-P043,C043-02,2026-12-22 04:21,0.7,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/sgis/emd_2025.csv; 바깥(github.com/vuski/admdongkor) ver20261001/HangJeongDong_ver20261001.ge; lib-innovator lab/claims/P032.yaml C032-01 (자료실판 공공 시간,"(본 추정, 시간표상 계산, 운영 권고 아님) C032-03 과 같은 정"
-P044,C044-05,2026-12-22 04:21,0.7,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/population/by_sigungu_202512.csv; gov-lib-data data/chongram-lib/list.csv,(중복 줄 정리 v1d) 전국도서관표준데이터 LBRRY_SE=공공도서관 
-P044,C044-06,2026-12-22 04:21,0.7,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/population/by_sigungu_202512.csv,"(애매한 글자·민감도) C044-01 풀기 v1 로 공공도서관 1,452"
-P044,C044-07,2026-12-22 04:21,0.7,culture-standard data/lbrry/latest.csv.gz; gov-lib-data data/population/by_sigungu_202512.csv,(월요일 가장 가까운 여는 공공도서관) C044-05 엄격판 32곳의 1
+문제,주장id,기다리기시작,기다린시간_h(기준 2026-12-22 06:00),원천저장소,주장_첫40자
+P010,C010-12,2026-12-21 23:00,7.0,culture-standard·gov-lib-data,"v3 점수표(234곳)에서 합계 8.0 은 안성시 1곳, 7.0 이상은 "
+P014,C014-27,2026-12-22 04:21,1.6,"vuski/admdongkor (공개, raw 주소로 받음, sha256 843ece3a…a605);culture-standard;gov-lib-data;부천시립도서관 누리집 이용시간 표(자료실판 시간, C032-01 과 같음)","(C014-26 과 모든 정의 같고, 밤 시각만 자료실판=C032-01 "
+P014,C014-28,2026-12-22 04:21,1.6,"vuski/admdongkor (공개, raw 주소로 받음, sha256 843ece3a…a605);culture-standard;gov-lib-data;부천시립도서관 누리집 이용시간 표(자료실판 시간, C032-01 과 같음)","(민감도, C014-26·27 정의 그대로, 후보점 격자만 바꿈: EPS"
+P014,C014-29,2026-12-22 05:00,1.0,"vuski/admdongkor (공개, raw 주소로 받음, sha256 843ece3a…a605);culture-standard;gov-lib-data;부천시립도서관 누리집 이용시간 표(종합자료실 시각, C032-01 과 같음)","(C014-27 을 동점 규칙까지 적어 다시 씀, 시간표상 계산, 운영 "
+P014,C014-30,2026-12-22 05:00,1.0,"vuski/admdongkor (공개, raw 주소로 받음, sha256 843ece3a…a605);culture-standard;gov-lib-data;부천시립도서관 누리집 이용시간 표(종합자료실 시각, C032-01 과 같음)","(민감도, C014-28 을 동점 규칙까지 적어 다시 씀, 시간표상 계산"
+P014,C014-31,2026-12-22 05:00,1.0,"vuski/admdongkor (공개, raw 주소로 받음, sha256 843ece3a…a605);culture-standard;gov-lib-data;부천시립도서관 누리집 이용시간 표(종합자료실 시각, C032-01 과 같음)","(민감도, 시간표상 계산, 운영 권고 아님, code/P014_낮밤_동률"
+P017,C017-16,2026-12-22 01:00,5.0,lib-innovator,눈가림 응시 1회째(v3): 새로 띄운 Opus 5.5 에이전트 1명이 
+P017,C017-17,2026-12-22 02:21,3.6,lib-innovator,눈가림 응시 1~3회째(v3) 저장된 답 파일 3개 lab/board/P
+P017,C017-18,2026-12-22 03:21,2.6,gov-lib-data;lib-innovator,"정답 열쇠 v3.1(lab/board/P017/시험질문-v3.1.csv,"
+P017,C017-19,2026-12-22 03:21,2.6,lib-innovator,저장된 눈가림 답 3개(lab/board/P017/시험3단계_눈가림_답_
+P023,C023-21,2026-12-22 01:00,5.0,gov-lib-data,C023-20 의 받는 조항(본문 공백을 하나로 줄임)에서 '받은 자료를
+P028,C028-04,2026-12-22 01:00,5.0,gov-lib-data,C028-01 의 63건(법률안 이름이 정규식 ^(도서관법|작은도서관 진
+P028,C028-05,2026-12-22 01:00,5.0,gov-lib-data,C028-04 의 48건을 요약에서 '누가(주어) 무엇을 하여야 한다/할
+P028,C028-06,2026-12-22 01:00,5.0,gov-lib-data,culture_bills.csv 와 summaries.csv 를 BILL
+P028,C028-07,2026-12-22 01:00,5.0,gov-lib-data,"culture_bills.csv 3028건(문화 분야 의원발의, 20~2"
+P035,C035-03,2026-12-22 00:00,6.0,gov-lib-data (공개),gov-lib-data data/g2b_culture/works.csv 
+P035,C035-04,2026-12-22 00:00,6.0,gov-lib-data (공개),"C035-03 의 32,366계약에서 code/P035_공사계약.py 머"
+P035,C035-10,2026-12-22 05:00,1.0,gov-lib-data (공개);culture-standard (공개),C035-09 엄격판 5억 원 이상 266사업의 시군구 배정: ①수요기관
+P035,C035-11,2026-12-22 05:00,1.0,gov-lib-data (공개),gov-lib-data data/g2b_culture/works.csv 
+P036,C036-02,2026-12-22 01:00,5.0,gov-lib-data,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
+P036,C036-03,2026-12-22 01:00,5.0,gov-lib-data,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
+P036,C036-04,2026-12-22 01:00,5.0,gov-lib-data,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
+P036,C036-05,2026-12-22 01:00,5.0,gov-lib-data,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
+P036,C036-06,2026-12-22 01:00,5.0,gov-lib-data,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
+P036,C036-07,2026-12-22 01:00,5.0,gov-lib-data,비교군 정의: 행안부 주민등록 2025-12(gov-lib-data da
+P037,C037-05,2026-12-22 05:00,1.0,lib-innovator,2026-12-21 하루 main 에 들어온 lab/board/P*/ 아
+P037,C037-06,2026-12-22 05:00,1.0,lib-innovator,C037-05 에서 첫 판정이 다름 또는 확인 못 함-정의 부족인 주장 
+P037,C037-07,2026-12-22 05:00,1.0,lib-innovator,2026-12-22 05:06 까지 main 에 들어온 lab/board
+P038,C038-09,2026-12-22 03:21,2.6,gov-lib-data,경기데이터드림 학교도서관 운영현황(gov-lib-data data/gg/
+P038,C038-10,2026-12-22 03:21,2.6,gov-lib-data,"C038-06 표본(8,913곳), D=LBRRY_CRQFC_RET_ST"
+P038,C038-11,2026-12-22 03:21,2.6,gov-lib-data,C038-06 표본 학교의 ADRCD_CD 앞 5자리를 시군구코드로(by
+P038,C038-18,2026-12-22 05:00,1.0,gov-lib-data,경기데이터드림 학교도서관 운영현황(data/gg/Schoollibrryo
+P038,C038-19,2026-12-22 05:00,1.0,gov-lib-data,"C038-10·C038-11 의 표본·식·효과 값은 그대로이고, 순열 p"
+P038,C038-20,2026-12-22 05:00,1.0,gov-lib-data;e-나라지표,학교알리미 공시 2025 학교도서관 수를 공식 값과 견주면 초·중·고 관
+P039,C039-01,2026-12-22 01:00,5.0,gov-lib-data,gov-lib-data data/ordinance/index.csv(20
+P039,C039-02,2026-12-22 01:00,5.0,gov-lib-data,도서관법 2026-04-28 공포(제21588호)·2026-10-29 시
+P039,C039-03,2026-12-22 01:00,5.0,gov-lib-data,C039-01 의 191개 조례 본문(머리 --- … --- 와 '## 
+P039,C039-04,2026-12-22 01:00,5.0,gov-lib-data,C039-01 의 191개 조례 본문(C039-03 과 같은 범위)에서 
+P039,C039-05,2026-12-22 01:00,5.0,gov-lib-data,"부천시 작은도서관 지원 조례(index 공포 2024-06-03, 부칙 "
+P039,C039-06,2026-12-22 05:00,1.0,gov-lib-data,[조례] index.csv 에서 종류=조례이고 자치법규명의 공백을 지운 
+P039,C039-07,2026-12-22 05:00,1.0,gov-lib-data,"도서관법 전부개정(법률 제18547호, 2021-12-07 공포, 공포 "
+P039,C039-08,2026-12-22 05:00,1.0,gov-lib-data,[조례] index.csv 에서 종류=조례이고 자치법규명의 공백을 지운 
+P040,C040-01,2026-12-22 01:00,5.0,gov-lib-data,(알려진 값 재현) gov-lib-data data/subway_time
+P040,C040-03,2026-12-22 01:00,5.0,gov-lib-data;culture-standard,"(시간표상 계산, 열차 수 기준) C040-02 의 3곳에서 같은 9시간"
+P041,C041-01,2026-12-22 02:21,3.6,culture-standard;gov-lib-data,"(알려진 값 재현과 붙이기) 표준 3,627줄(meta 3,627)·그중"
+P041,C041-03,2026-12-22 02:21,3.6,culture-standard;gov-lib-data,(C032-06 과 잇기) 느슨판으로 붙은 곳 중 표준 LBRRY_SE=
+P041,C041-04,2026-12-22 02:21,3.6,culture-standard;gov-lib-data,(부천) 열람실자료에 있는 부천 3관(북부·송내·한울빛)은 모두 엄격판으
+P041,C041-06,2026-12-22 03:21,2.6,culture-standard;gov-lib-data,"(C041-03 대체, C041-05 판3) 붙은 곳 중 표준 LBRRY"
+P041,C041-07,2026-12-22 03:21,2.6,gov-lib-data,(조례에 방별 시각이 있나) gov-lib-data data/ordina
+P041,C041-08,2026-12-22 03:21,2.6,gov-lib-data;culture-standard,(조례 방별 시각 × 표준) C041-07 의 따로 적은 35곳 중 표준
+P041,C041-10,2026-12-22 04:21,1.6,culture-standard;gov-lib-data,"(C032-06 가르기, code/P041_C032-06_가르기.py 규"
+P041,C041-11,2026-12-22 04:21,1.6,culture-standard;gov-lib-data,"(두 증거가 서로 맞나, C041-10 정의) 열람실 통합자료(Y)와 조"
+P041,C041-12,2026-12-22 04:21,1.6,culture-standard,"(표본 치우침, C041-10 정의) 맞댄 289줄의 시도별 몫(맞댄/모"
+P042,C042-01,2026-12-22 03:21,2.6,gov-lib-data,"(알려진 값 재현·장면 고정) 좌석자료 289줄·lclgvNm 46곳, "
+P042,C042-02,2026-12-22 03:21,2.6,gov-lib-data,"(그 시각 좌석 이용률, 공통 정의) 2026-12-01(화) 20:24"
+P042,C042-03,2026-12-22 03:21,2.6,gov-lib-data,"(운영 판정과 자료 품질 신호, 공통 정의) 분석 방 253 중 관정보 "
+P042,C042-04,2026-12-22 03:21,2.6,gov-lib-data,"(부천, 공통 정의) 장면에 든 부천 관은 북부·송내·한울빛 3관 9방("
+P043,C043-02,2026-12-22 04:21,1.6,culture-standard;gov-lib-data;바깥(github.com/vuski/admdongkor);lib-innovator,"(본 추정, 시간표상 계산, 운영 권고 아님) C032-03 과 같은 정"
+P044,C044-01,2026-12-22 03:21,2.6,culture-standard,"전국도서관표준데이터 LBRRY_SE=공공도서관 1,452줄의 CLOSE_"
+P044,C044-02,2026-12-22 03:21,2.6,culture-standard;gov-lib-data,"C044-01 의 풀기로, 공공도서관을 시군구로 묶으면(열쇠 = CTPR"
+P044,C044-03,2026-12-22 03:21,2.6,culture-standard;gov-lib-data,"(넓은판, 같은 주) C044-02 와 같은 묶기·175곳에서, 일부 주"
+P044,C044-04,2026-12-22 03:21,2.6,culture-standard,(알려진 값 재현) C044-01 풀기로 경기도 부천시 공공도서관 16관
+P044,C044-06,2026-12-22 04:21,1.6,culture-standard;gov-lib-data,"(애매한 글자·민감도) C044-01 풀기 v1 로 공공도서관 1,452"
+P044,C044-07,2026-12-22 04:21,1.6,culture-standard;gov-lib-data,(월요일 가장 가까운 여는 공공도서관) C044-05 엄격판 32곳의 1
+P049,C049-01,2026-12-22 05:00,1.0,"culture-standard;gov-lib-data;vuski/admdongkor (공개, sha256 843ece3a…a605)","정의(시간표상 계산, 수요 아님, ""표준 평일 운영시간 기준"" — 자료실"
+P049,C049-02,2026-12-22 05:00,1.0,"culture-standard;gov-lib-data;vuski/admdongkor (공개, sha256 843ece3a…a605)",C049-01 과 같은 정의에서 한 가지씩만 바꾼 민감도. ① 일부 주 
+P049,C049-03,2026-12-22 05:00,1.0,"culture-standard;gov-lib-data;vuski/admdongkor (공개, sha256 843ece3a…a605)","C049-01 과 같은 정의·14곳에서, 화·수·목 20시 빈틈이 세 날"
+P050,C050-01,2026-12-22 05:00,1.0,gov-lib-data,(휴관 요일이 적힌 층) 표본은 gov-lib-data data/ordi
+P050,C050-02,2026-12-22 05:00,1.0,gov-lib-data;culture-standard,(글과 표준데이터의 휴관 요일이 맞나) 표준데이터에서 LBRRY_SE=공
+P050,C050-03,2026-12-22 05:00,1.0,gov-lib-data;culture-standard,"(월요일 전관 휴관 시군구는 어느 층인가) C044-05 엄격판(v1d,"
