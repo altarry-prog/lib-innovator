@@ -7,10 +7,12 @@
 비공개 저장소(culture-research, gov-ax-lab)는 건수·일치 수만 찍는다(제목·행을 찍지 않음).
 공개 자료(gov-lib-data)의 공개 목록 제목은 필요할 때만 찍는다.
 """
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import csv, glob, json, os, re, sys
 from collections import Counter, defaultdict
 
-GLD = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/data/gov-lib-data'
+GLD = sys.argv[1] if len(sys.argv) > 1 else _os.path.join(LAB_DATA, 'gov-lib-data')
 CR = sys.argv[2] if len(sys.argv) > 2 else None
 GAX = sys.argv[3] if len(sys.argv) > 3 else None
 D = os.path.join(GLD, 'data')

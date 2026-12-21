@@ -2,8 +2,10 @@
 """P001/P021: 부천 행정동별 인구와 공공도서관 연결 점검.
 사용: python3 P001_사각지대_점검.py <gov-lib-data 경로>
 좌표는 읽지도 출력하지도 않는다."""
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import csv, sys, re, collections
-G = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/gov-lib-data'
+G = sys.argv[1] if len(sys.argv) > 1 else _os.path.join(LAB_DATA, 'gov-lib-data')
 def rd(p): return list(csv.DictReader(open(f'{G}/{p}', encoding='utf-8-sig')))
 # --- 부천 SGIS 연도별
 by = {}

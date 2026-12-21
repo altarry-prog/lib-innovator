@@ -3,9 +3,11 @@
 #   - 2026-12-08/ (기준관 1곳) + 2026-12-15-h34-*/ (17곳) = 부천 공공 18관
 # 공개 규칙: 관별 값은 화면에도 찍지 않는다. 합산 비율·관 수만 찍는다. 파일로 저장하지 않는다.
 # 쓰는 법: python3 code/P034_시간대대출.py [gov-ax-lab 경로]
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import glob, json, os, sys
 
-ROOT = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/gov-ax-lab"
+ROOT = sys.argv[1] if len(sys.argv) > 1 else _os.path.join(LAB_DATA, "gov-ax-lab")
 BASE = os.path.join(ROOT, "data/clean/d4l-local")
 
 # P032(2026-12-21 2221) 의 자료실 시간 판정(누리집 이용시간표 사본 기준) — 관 이름은 폴더 이름과 맞추는 데만 쓴다

@@ -8,9 +8,11 @@
  - 전체묶음: 이름에 도서관·독서가 든 모든 조례·규칙(장난감도서관 제외)
 조항 유무는 '삭제' 아닌 조 단위(부칙 앞)에서 낱말 규칙(정규식)이 한 번이라도 맞으면 있음.
 """
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import csv, re, sys, os, json, random, collections
 
-GLD = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/gov-lib-data'
+GLD = sys.argv[1] if len(sys.argv) > 1 else _os.path.join(LAB_DATA, 'gov-lib-data')
 OUT = sys.argv[2] if len(sys.argv) > 2 else '/tmp'
 ORD = os.path.join(GLD, 'data', 'ordinance')
 

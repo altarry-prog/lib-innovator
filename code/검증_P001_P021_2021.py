@@ -3,9 +3,11 @@
 좌표·주소는 출력하지 않는다. 행정동 경계는 vuski/admdongkor ver20261001 geojson(인자 1).
 사용: python3 검증_P001_P021_2021.py <geojson경로>
 """
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import sys, csv, gzip, json, re
 GEO = sys.argv[1]
-ROOT = '/home/claude/data'
+ROOT = LAB_DATA
 sg = {r['행정구역명']: r for r in csv.DictReader(open(f'{ROOT}/gov-lib-data/data/sgis/emd_2025.csv', encoding='utf-8-sig')) if r['시군구'] == '부천시' or r['시군구'].startswith('부천')}
 sgis = {r['행정구역명']: (r['행정구역코드'], int(r['인구'])) for r in csv.DictReader(open(f'{ROOT}/gov-lib-data/data/sgis/emd_2025.csv', encoding='utf-8-sig')) if r['시군구'].startswith('부천')}
 print('SGIS 부천 동', len(sgis), '인구합', sum(v[1] for v in sgis.values()))
@@ -80,7 +82,7 @@ print('좌표->동 1곳씩', all(len(v[0]) == 1 for v in loc.values()))
 # C001-04
 print('C001-04 꿈여울 동:', loc['꿈여울도서관'][0])
 # 정보나루 쪽 사본 좌표(비공개) — 결론만
-lj = json.load(open('/home/claude/bucheon-diorama/data/libraries.json'))['libraries']
+lj = json.load(open(_os.path.join(LAB_DATA, 'bucheon-diorama/data/libraries.json')))['libraries']
 def lj_find(k):
     for l in lj:
         if k in l['name'] and l.get('lat') is not None:

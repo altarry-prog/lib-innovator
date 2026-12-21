@@ -2,7 +2,7 @@
 """P010 디오라마 확산 점수표: 시군구마다 같은 도서관 3D 지도를 만들 공개 자료가 얼마나 갖춰졌나.
 
 쓰는 법:  python3 -I P010_확산점수표.py <culture-standard 경로> <gov-lib-data 경로> <출력 csv>
- 예: python3 -I code/P010_확산점수표.py /home/claude/culture-standard /home/claude/gov-lib-data lab/board/P010/2026-12-21-점수표.csv
+ 예: python3 -I code/P010_확산점수표.py <자료>/culture-standard <자료>/gov-lib-data lab/board/P010/2026-12-21-점수표.csv
 
 입력(모두 공개, 이용조건 제한 없음/공공누리 1유형):
   culture-standard/data/lbrry/latest.csv.gz            전국도서관표준데이터(공공데이터포털 15013109, 수집 2026-12-20)

@@ -1,6 +1,8 @@
 """검증원 2321: C034-01~03 독립 재계산. 비공개 원천을 읽기만 하고 결론 숫자만 화면에 찍는다."""
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import json, glob, os
-B = '/home/claude/gov-ax-lab/data/clean/d4l-local'
+B = _os.path.join(LAB_DATA, 'gov-ax-lab/data/clean/d4l-local')
 dirs = [B + '/2026-12-08'] + [d for d in sorted(glob.glob(B + '/2026-12-15-h34-*'))
                               if not d.endswith('해밀') and os.path.exists(d + '/trend-H.json')]
 names = ['상동' if d.endswith('12-08') else d.split('h34-')[1] for d in dirs]
@@ -23,7 +25,7 @@ for k, v in dz.items(): print(k, '0인 관', len(v), v)
 
 # ---- C032-01: 자료실판(누리집 사본) vs 표준데이터판 ----
 import csv, gzip
-F = json.load(open('/home/claude/bucheon-diorama/data/src/bcl/facilities.json'))
+F = json.load(open(_os.path.join(LAB_DATA, 'bucheon-diorama/data/src/bcl/facilities.json')))
 DAYS = ['월', '화', '수', '목', '금', '토', '일']
 def closed_days(s):
     head = s.split('법정')[0]
@@ -35,7 +37,7 @@ for it in F['items']:
     room[it['library'].replace('도서관', '')] = (h(o), h(c), closed_days(it['closed']))
 def open_at(tab, day, t): return sorted(n for n, (o, c, cd) in tab.items() if day not in cd and o <= t < c)
 std = {}
-for r in csv.DictReader(gzip.open('/home/claude/culture-standard/data/lbrry/latest.csv.gz', 'rt', encoding='utf-8-sig')):
+for r in csv.DictReader(gzip.open(_os.path.join(LAB_DATA, 'culture-standard/data/lbrry/latest.csv.gz'), 'rt', encoding='utf-8-sig')):
     if r['SIGNGU_NM'] == '부천시' and r['LBRRY_SE'] == '공공도서관':
         cd = set()
         for p in r['CLOSE_DAY'].split('국가지정')[0].split('+'):

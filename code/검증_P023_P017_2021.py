@@ -1,6 +1,8 @@
 # 검증원 독립 계산: P023(C023-01~05), P017(C017-05·06). 연구원 코드는 보지 않고 새로 정의.
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import csv,re,collections,random,sys,os
-B='/home/claude/data/gov-lib-data/data/ordinance/'
+B=_os.path.join(LAB_DATA, 'gov-lib-data/data/ordinance/')
 R=list(csv.DictReader(open(B+'index.csv',encoding='utf-8-sig')))
 EX='작은|장난감|사립|기증|위탁|이동|학교|병영|병원|꿈나무|어린이 ?도서관|어린이 영어|청소년 ?도서관|마을|공동체|문고|특화|농촌|아파트|민간|문화의집|지혜|평생교육|점자|장애|책놀이|스마트도서관|공동주택|사용료|제적|폐기|재활용|사서|협의회|교육청'
 def core(x):

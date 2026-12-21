@@ -3,6 +3,8 @@
 쓰는 법: python3 code/P014_비교도시_대표점.py <gov-lib-data> <lbrry.csv.gz> <adm.geojson>
 필요: shapely 2.x, numpy. 좌표는 찍지 않는다(동 이름·인구·거리만).
 """
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import sys, csv, gzip, json, math, re, collections
 import numpy as np
 import shapely
@@ -109,10 +111,10 @@ REP = {
     'GEOS PointOnSurface(국소평면 m)': {k: transform(fb, shapely.point_on_surface(transform(fk, shape(geo[k]['geometry'])))).coords[0] for k in sg},
 }
 # 우리(21시 검증원) 방식: code/검증_P001_P014_P021_2121.py rep_point 를 그대로 불러 씀
-sys.argv = ['x', GLD, '/home/claude/culture-standard', ADM]
+sys.argv = ['x', GLD, _os.path.join(LAB_DATA, 'culture-standard'), ADM]
 import importlib.util
-spec = importlib.util.spec_from_file_location('v2121', '/home/claude/lib-innovator/code/검증_P001_P014_P021_2121.py')
-src = open('/home/claude/lib-innovator/code/검증_P001_P014_P021_2121.py', encoding='utf-8').read()
+spec = importlib.util.spec_from_file_location('v2121', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '검증_P001_P014_P021_2121.py'))
+src = open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '검증_P001_P014_P021_2121.py'), encoding='utf-8').read()
 ns = {}
 exec(src.split('# ---------- 원천 읽기')[0], ns)
 REP['연구실 가로선(21시)'] = {k: ns['rep_point']([p for p in (geo[k]['geometry']['coordinates'] if geo[k]['geometry']['type'] == 'MultiPolygon' else [geo[k]['geometry']['coordinates']])]) for k in sg}

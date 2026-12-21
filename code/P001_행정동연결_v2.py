@@ -5,10 +5,12 @@
 출력에는 좌표·상세주소를 찍지 않는다(도서관 이름·행정동 이름·건수만).
 경계 원천: SGIS 행정동 경계(공공누리 1유형) · vuski/admdongkor ver20261001(CC BY 4.0) — 사본이 bucheon-diorama/data/map/bucheon.json 에 있음.
 좌표 원천: 전국도서관표준데이터(culture-standard/data/lbrry/latest.csv.gz, 기준 2026-06-26)."""
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import csv, gzip, json, math, re, sys, collections
-G = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/gov-lib-data'
-S = sys.argv[2] if len(sys.argv) > 2 else '/home/claude/culture-standard'
-D = sys.argv[3] if len(sys.argv) > 3 else '/home/claude/bucheon-diorama'
+G = sys.argv[1] if len(sys.argv) > 1 else _os.path.join(LAB_DATA, 'gov-lib-data')
+S = sys.argv[2] if len(sys.argv) > 2 else _os.path.join(LAB_DATA, 'culture-standard')
+D = sys.argv[3] if len(sys.argv) > 3 else _os.path.join(LAB_DATA, 'bucheon-diorama')
 rd = lambda p: list(csv.DictReader(open(p, encoding='utf-8-sig')))
 # --- SGIS 2025 동(코드·구·인구)
 dongs = {}

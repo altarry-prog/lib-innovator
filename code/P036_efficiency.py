@@ -1,14 +1,16 @@
 """P036: 총람(2023 실적) 투입 대비 실적 — 비슷한 도시 14곳 중 부천의 자리.
 
-실행: python3 code/P036_efficiency.py /home/claude/gov-lib-data/data
+실행: python3 code/P036_efficiency.py <자료>/gov-lib-data/data
 출력: 표준출력 + lab/board/P036/지표표_2321.csv
 원천: data/chongram-lib/list.csv (문화기반시설총람 공공도서관, crtrYr=2023, pblshYr=2024, 공공누리 1유형)
       data/population/by_sigungu_202312.csv, by_sigungu_202512.csv (행안부 주민등록, 제한 없음·출처 표시)
 """
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import csv, sys, os
 from collections import defaultdict
 
-D = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/gov-lib-data/data"
+D = sys.argv[1] if len(sys.argv) > 1 else _os.path.join(LAB_DATA, "gov-lib-data/data")
 OUT = os.path.join(os.path.dirname(__file__), "..", "lab", "board", "P036", "지표표_2321.csv")
 METRO = ("특별시", "광역시")
 

@@ -13,15 +13,17 @@
 좌표는 계산에만 쓰고 결과·출력에 싣지 않는다(도서관 이름·동 이름·거리·건수만).
 '동 중심' = 동 경계 면적 중심(인구 가중 중심은 동 안 격자 인구 자료가 없어 못 씀).
 """
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import csv, gzip, json, math, os, sys, urllib.request, collections
 
-G = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/data/gov-lib-data'
-S = sys.argv[2] if len(sys.argv) > 2 else '/home/claude/data/culture-standard'
-GJ = sys.argv[3] if len(sys.argv) > 3 else '/home/claude/scratch-admdong2/HangJeongDong_ver20261001.geojson'
+G = sys.argv[1] if len(sys.argv) > 1 else _os.path.join(LAB_DATA, 'gov-lib-data')
+S = sys.argv[2] if len(sys.argv) > 2 else _os.path.join(LAB_DATA, 'culture-standard')
+GJ = sys.argv[3] if len(sys.argv) > 3 else _os.environ.get('ADMDONG_GEOJSON', 'HangJeongDong_ver20261001.geojson')
 OUT = sys.argv[4] if len(sys.argv) > 4 else None
 URL = 'https://raw.githubusercontent.com/vuski/admdongkor/master/ver20261001/HangJeongDong_ver20261001.geojson'
 if not os.path.exists(GJ):
-    os.makedirs(os.path.dirname(GJ), exist_ok=True)
+    os.makedirs(os.path.dirname(GJ) or '.', exist_ok=True)
     urllib.request.urlretrieve(URL, GJ)
 
 R = 6371.0088

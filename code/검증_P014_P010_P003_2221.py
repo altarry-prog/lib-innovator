@@ -1,14 +1,16 @@
 """검증원 2026-12-21 22:21 바퀴 — C014-11, C010-11~15, C003-05 독립 재계산.
 연구원 코드는 보지 않고 claims 문장·진행 글 정의만 보고 새로 짰다. 좌표는 출력하지 않는다.
 쓰는 법: python3 -I code/검증_P014_P010_P003_2221.py <HangJeongDong_ver20261001.geojson 경로> [--a8-both]
-  자료 경로: /home/claude/data/culture-standard, /home/claude/data/gov-lib-data (읽기만)
+  자료 경로: <자료>/culture-standard, <자료>/gov-lib-data (읽기만)
   동 경계: github.com/vuski/admdongkor ver20261001 (CC BY 4.0) 을 받아 경로로 넘긴다.
 """
+import os as _os  # 자료 저장소들이 있는 폴더: 환경변수 LAB_DATA, 없으면 이 저장소 옆(형제 폴더)
+LAB_DATA = _os.environ.get('LAB_DATA') or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 import sys
 GEO=sys.argv[1] if len(sys.argv)>1 and not sys.argv[1].startswith('--') else None
 print('==== P010 ====')
 import csv,gzip,re,collections
-R=list(csv.DictReader(gzip.open('/home/claude/data/culture-standard/data/lbrry/latest.csv.gz','rt',encoding='utf-8-sig')))
+R=list(csv.DictReader(gzip.open(_os.path.join(LAB_DATA, 'culture-standard/data/lbrry/latest.csv.gz'),'rt',encoding='utf-8-sig')))
 TOK=['전남광주통합특별시','전라남도','광주광역시']
 def nm(s):
     s=s or ''
@@ -40,8 +42,8 @@ for g in ['부평구','남동구','연수구']:
         p=[r for r in S if sido(r)=='인천광역시' and r['SIGNGU_NM']==g and r['LBRRY_SE']=='공공도서관']
         print(g,lab,sum(map(hascoord,p)),len(p),round(sum(map(hascoord,p))/len(p),3))
 
-L=list(csv.DictReader(gzip.open('/home/claude/data/culture-standard/data/lifelong-lecture/latest.csv.gz','rt',encoding='utf-8-sig')))
-B=list(csv.DictReader(open('/home/claude/data/gov-lib-data/data/building/library_building.csv',encoding='utf-8-sig')))
+L=list(csv.DictReader(gzip.open(_os.path.join(LAB_DATA, 'culture-standard/data/lifelong-lecture/latest.csv.gz'),'rt',encoding='utf-8-sig')))
+B=list(csv.DictReader(open(_os.path.join(LAB_DATA, 'gov-lib-data/data/building/library_building.csv'),encoding='utf-8-sig')))
 AB={'서울':'서울특별시','부산':'부산광역시','대구':'대구광역시','인천':'인천광역시','광주':'광주광역시','대전':'대전광역시','울산':'울산광역시','세종':'세종특별자치시','경기':'경기도','강원':'강원특별자치도','충북':'충청북도','충남':'충청남도','전북':'전북특별자치도','전남':'전라남도','경북':'경상북도','경남':'경상남도','제주':'제주특별자치도'}
 def bsido(s,g):
     s=AB.get(s,s)
@@ -103,7 +105,7 @@ for lab,S in [('v3①만',S1),('v3',S2)]:
 
 print('==== P003 ====')
 import csv,re,collections
-D='/home/claude/data/gov-lib-data/data/'
+D=_os.path.join(LAB_DATA, 'gov-lib-data/data/')
 P=[r for r in csv.DictReader(open(D+'population/by_sigungu_202512.csv',encoding='utf-8-sig'))]
 U=[dict(r,시군구=r['시군구'] or r['시도']) for r in P if (r['시군구'] and ' ' not in r['시군구']) or r['시도'].startswith('세종')]
 print('units',len(U),sum(int(r['총인구']) for r in U))
@@ -174,7 +176,7 @@ if GEO:
     G=json.load(open(GEO))
     F=[f for f in G['features'] if '부천' in f['properties'].get('adm_nm','')]
     print(len(F),F[0]['properties'])
-    L=[r for r in csv.DictReader(gzip.open('/home/claude/data/culture-standard/data/lbrry/latest.csv.gz','rt',encoding='utf-8-sig')) if r['SIGNGU_NM']=='부천시' and r['LBRRY_SE']=='공공도서관']
+    L=[r for r in csv.DictReader(gzip.open(_os.path.join(LAB_DATA, 'culture-standard/data/lbrry/latest.csv.gz'),'rt',encoding='utf-8-sig')) if r['SIGNGU_NM']=='부천시' and r['LBRRY_SE']=='공공도서관']
     print(len(L))
     for r in L: print(r['LBRRY_NM'],r['WEEKDAY_OPER_OPEN_HHMM'],r['WEEKDAY_OPER_COLSE_HHMM'],r['CLOSE_DAY'])
     def t(x): return int(x.replace(':',''))
@@ -183,7 +185,7 @@ if GEO:
     def opn(day): return [r for r in L if t(r['WEEKDAY_OPER_COLSE_HHMM'])>=2000 and day not in re.split(r'[+(]',r['CLOSE_DAY'])]
     for d in ['월','화','수','목','금']: print(d,len(opn(d)),[r['LBRRY_NM'] for r in opn(d)] if d in '월금' else '')
     P={}
-    for r in csv.DictReader(open('/home/claude/data/gov-lib-data/data/sgis/emd_2025.csv',encoding='utf-8-sig')):
+    for r in csv.DictReader(open(_os.path.join(LAB_DATA, 'gov-lib-data/data/sgis/emd_2025.csv'),encoding='utf-8-sig')):
         if r['시군구'].startswith('부천'): P[r['행정구역명']]=int(r['인구'])
     print('sgis 부천',len(P),sum(P.values()))
     def rings(g):
