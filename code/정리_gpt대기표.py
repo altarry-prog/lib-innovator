@@ -7,6 +7,7 @@ lab/board/_안건/gpt-대기표.csv 로 쓴다.
 쓰는 법:  python3 code/정리_gpt대기표.py "2026-12-22 03:21"   (기준 시각, 한국 시간. 빼면 지금 시각)
 메모의 시각 꼴(섞여 있음): '2026-12-22 02:21부터' / '12-22 00시부터' / '12-21 23시부터'.
 연도가 없으면 기준 시각의 연도, '00시'는 00분으로 친다.
+새 주장으로 대체된 옛 주장은 뺀다: 메모에 'gpt 기다림 끝' · '대체됨' · 'C000-00 로 대체' 가 있는 것(2026-12-22 06:21).
 'gpt 대기' 뒤에 시각이 없는 주장은 표에 '시각 없음'으로 넣고 기다린 시간은 빈칸.
 """
 import csv, glob, os, re, sys
@@ -18,6 +19,9 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "lab/board/_안건/gpt-대기표.csv")
 PAT = re.compile(r"gpt 대기\(\s*(?:(\d{4})-)?(\d{1,2})-(\d{1,2})\s+(\d{1,2})(?::(\d{2})|시)")
+
+
+OLD = re.compile(r"gpt 기다림 끝|대체됨|C\d{3}-\d+\s*(?:으)?로 대체")
 
 
 def items_of(d):
@@ -32,14 +36,17 @@ def items_of(d):
 
 def main():
     base = datetime.strptime(sys.argv[1], "%Y-%m-%d %H:%M") if len(sys.argv) > 1 else datetime.now()
-    rows = []
+    rows, old = [], []
     for f in sorted(glob.glob(os.path.join(ROOT, "lab/claims/*.yaml"))):
         prob = os.path.basename(f)[:-5]
         for c in items_of(yaml.safe_load(open(f, encoding="utf-8"))):
             if not isinstance(c, dict):
                 continue
             memo = str(c.get("메모", ""))
-            if str(c.get("상태", "")).strip() != "미검증" or "gpt 대기" not in memo:
+            if str(c.get("상태", "")).strip() != "미검증" or not re.search("gpt 대기|gpt 기다림 끝", memo):
+                continue
+            if OLD.search(memo):
+                old.append(c.get("id", ""))
                 continue
             m = PAT.search(memo)
             if m:
@@ -63,6 +70,7 @@ def main():
         w.writerows(rows)
     timed = [r for r in rows if r[3] != ""]
     print("전체", len(rows), "| 시각 없음", len(rows) - len(timed))
+    print("대체되어 뺀 것", len(old), old)
     print("문제별", dict(sorted(Counter(r[0] for r in rows).items())))
     if timed:
         mx = max(r[3] for r in timed)

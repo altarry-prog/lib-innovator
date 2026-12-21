@@ -78,8 +78,8 @@ for r in csv.DictReader(open(os.path.join(DIR, 'P041_조례_맞대기_명단.csv
     amb['O_줄' + str(len(hit))] += 1
     i = hit[0]
     sc = hm(pop[i]['WEEKDAY_OPER_COLSE_HHMM'])
-    rc = {hm(x.split('-')[1]) for x in r['조례_자료실'].split(';') if '-' in x}
-    yc = {hm(x.split('-')[1]) for x in r['조례_열람실'].split(';') if '-' in x}
+    rc = {hm(x.split('-')[1]) for x in r['조례_자료실'].split(' / ') if '-' in x}
+    yc = {hm(x.split('-')[1]) for x in r['조례_열람실'].split(' / ') if '-' in x}
     p = r['판정']
     if r['시군구'] == '순천시':
         o = '없음'
