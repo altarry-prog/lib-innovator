@@ -1,0 +1,21 @@
+번호,판정,값,근거 경로,한 줄 까닭
+X01,답함,29.4,gov-lib-data/data/schoollib,2025 초등_이용현황 주소에 부천시 64교: LBRRY_LN_DTA_FGR 합 989567 ÷ LYR_ALL_STDNT_FGR 합 33653. 단위 권
+X02,답함,6;16,gov-lib-data/data/localdata-movie_theaters;gov-lib-data/data/chongram-lib,영업/정상 줄 수 2 이하: 태백시 횡성군 영월군 평창군 양구군 양양군(모두 2개). 총람 도서관 4+3+2+5+1+1. 단위 곳
+X03,답함,;9246,gov-lib-data/data/chongram-lib,2024년만 구함: 서울 212줄 bgtAmt 합 248545221000 ÷ utlzBkCnt 합 26881519. 2023년 판은 git 이력에만 있는데 이번 지시가 git 명령을 금지해 열지 않아 비움(자료가 없다는 뜻 아님). 단위 원
+X04,답함,33;8,culture-standard/data/closed-school;gov-lib-data/data/chongram-lib,여수시. PRCUSE_STUS_SE_NM=미활용 줄 수(전라남도 19 + 전남광주통합특별시 14). 도서관은 주소가 여수시인 줄. 단위 곳
+X05,결론만,,gov-lib-data/data/libsta_small,작은도서관별 2024년 실적을 모은 기록은 있으나 이용조건 확인 필요·비공개로 옮김이라 값을 싣지 못함
+X06,답함,17,gov-lib-data/data/population,by_sigungu_202212 와 202512 의 시·군 줄 31개 비교: 총인구 늘고 0~9세(male0Age+feml0Age) 줄어든 곳. 단위 곳
+X07,답할 수 없음,,gov-lib-data/data/schoollib,이용현황에는 대출 자료 수 합계만 있고 만화책 등 종류별 대출 칸이 없음
+X08,답할 수 없음,,gov-lib-data/data/building;gov-lib-data/data/library_facility,건축물대장 정리본은 준공연도·연면적·주용도뿐이고 시설 지표 기록에도 내진설계 항목이 없음
+X09,답할 수 없음,,culture-standard/data/closed-school,대부 여부(PRCUSE_STUS_SE_NM)만 있고 임대료(대부료) 금액 칸이 없음
+X10,답함,80,culture-standard/data/tour-info-center,WINTER_OPER_CLOSE_HHMM < SUMMER_OPER_CLOSE_HHMM 인 줄 수(하나라도 00:00 이면 뺌). 단위 곳
+X11,답함,14.5,gov-lib-data/data/kopis,경기. area_monthly 2025년 12달 매출액 합 251275392816 ÷ 합계 줄 1732816203163. 묶음 줄(경기/인천·경상도 등)은 시·도로 보지 않음. 단위 %
+X12,결론만,,gov-lib-data/data/kcisa-592,전국 가족 유아 동반 가능 문화시설 자료를 모았으나 협의 필요·비공개로 옮김이라 값을 싣지 못함
+X13,결론만,,gov-lib-data/data/kcisa-624,카페가 있는 서점 자료를 모았으나 협의 필요·비공개로 옮김이라 값을 싣지 못함
+X14,답함,1498,gov-lib-data/data/chongram-culture-center;gov-lib-data/data/population,경기 문화원 31곳 lcgvSbsd 합 20516245547 ÷ 202412 경기 총인구 13694685. 단위 원
+X15,답할 수 없음,,culture-standard/data/lifelong-lecture,정원(PSNCPA)만 있고 신청자·수강자 수 칸이 없음
+X16,답함,3;2,gov-lib-data/data/localdata-performance_halls,주소가 경기도인 줄에서 LCPMT_YMD 2024년 3 / CLSBIZ_YMD 2024년 2. 단위 곳
+X17,답함,9.5,gov-lib-data/data/building,경기 213곳 중 사용승인연도 빈 2곳을 뺀 211곳 가운데 1995년 이전 20곳. 단위 %
+X18,답함,8000,gov-lib-data/data/chongram-museum,fndnMnbdNm=사립이고 msmGradSprtnNm 1종·2종인 362곳의 fyerVwngNope 가운데값(0명 포함). 단위 명
+X19,답함,5,gov-lib-data/data/ordinance,종류=조례이고 이름에 작은도서관이 글자 그대로 든 것이 없는 시·군: 의정부시 동두천시 양주시 포천시 광명시. 광명시는 작은 도서관으로 띄어 쓴 조례가 있어 띄어쓰기를 무시하면 4. 단위 곳
+X20,답함,5.6,gov-lib-data/data/chongram-lib;gov-lib-data/data/population,서울특별시. ctmrCnt 합 52250034(서울로 적힌 1줄 합침) ÷ 202412 총인구 9331828. 단위 번

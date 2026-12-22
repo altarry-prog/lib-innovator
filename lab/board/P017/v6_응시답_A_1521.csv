@@ -1,0 +1,21 @@
+번호,판정,값,근거 경로,한 줄 까닭
+X01,답함,29.4,gov-lib-data/data/schoollib,2025/초등_이용현황.csv 주소가 부천시인 64교. LBRRY_LN_DTA_FGR 합 989567 ÷ LYR_ALL_STDNT_FGR 합 33653. 단위 권
+X02,답함,6;16,gov-lib-data/data/localdata-movie_theaters;gov-lib-data/data/chongram-lib;gov-lib-data/data/population,"SALS_STTS_CD=01(영업/정상) 줄 수가 2개 이하: 태백시·횡성군·영월군·평창군·양구군·양양군(모두 2개, 0개인 곳 없음). 도서관은 총람 주소의 시군별 줄 수. 시군 18곳 이름은 인구 자료로 맞춤. 단위 곳"
+X03,답함,10201;9246,gov-lib-data/data/chongram-lib,"서울 bgtAmt 합 ÷ utlzBkCnt 합. 2023년 실적(커밋 56124fd, 207곳)은 금액이 천원 단위라 1000을 곱함, 2024년 실적(212곳)은 원 단위. 단위 원"
+X04,답함,33;8,culture-standard/data/closed-school;gov-lib-data/data/chongram-lib,전라남도 여수시. PRCUSE_STUS_SE_NM=미활용 줄 수: 전라남도 19 + 전남광주통합특별시 14 = 33(문항대로 줄 수를 합침). 같은 학교가 두 이름에 겹쳐 올라 학교 이름으로 겹침을 빼면 20곳이며 그래도 1위. 도서관은 총람 여수시 8줄. 단위 곳
+X05,결론만,,gov-lib-data/data/libsta_small,2024년 작은도서관 도서관별 통계를 모은 기록이 있으나 이용조건이 확인 필요이고 비공개로 옮겨져 숫자·시군 이름을 싣지 못함
+X06,답함,17,gov-lib-data/data/population,2022년 12월과 2025년 12월 시군 줄(구 줄 제외) 비교. 총인구 증가 그리고 male0+feml0AgeNmprCnt(0~9세) 감소. 광명·광주·김포·시흥·안성·안양·양평·여주·연천·오산·용인·의왕·이천·파주·평택·하남·화성. 단위 곳
+X07,답할 수 없음,,gov-lib-data/data/schoollib;gov-lib-data/data/gg/Schoollibrryuse;gov-lib-data/data/gg/Schoollibrrydatahold,대출 자료 수의 총계만 있고 만화 등 자료 종류별 대출 칸이 없음
+X08,답할 수 없음,,gov-lib-data/data/building;gov-lib-data/data/library_facility;gov-lib-data/data/chongram-lib;gov-lib-data/data/libsta_ref,"건축물대장 정리본은 사용승인연도·연면적·주용도뿐이고, 다른 도서관 자료의 칸 설명에도 내진설계 여부가 없음"
+X09,답할 수 없음,,culture-standard/data/closed-school,폐교 표준데이터에는 대부 여부만 있고 임대료(대부료) 칸이 없음
+X10,답함,80,culture-standard/data/tour-info-center,593줄 중 여름·겨울 닫는 시각 하나라도 00:00인 3줄을 뺀 590줄에서 WINTER_OPER_CLOSE_HHMM < SUMMER_OPER_CLOSE_HHMM 인 줄. 단위 곳
+X11,답함,14.5,gov-lib-data/data/kopis,경기. area_monthly.csv 2025년 12달 매출액 합 ÷ 합계 줄(경기/인천·경상도·전라도·충청도 묶음 줄은 시도로 보지 않음). 단위 %
+X12,결론만,,gov-lib-data/data/kcisa-592,전국 가족 유아 동반 가능 문화시설 자료를 모은 기록이 있으나 협의 필요이고 비공개로 옮겨져 숫자를 싣지 못함
+X13,결론만,,gov-lib-data/data/kcisa-624,카페가 있는 서점 자료를 모은 기록이 있으나 협의 필요이고 비공개로 옮겨져 숫자를 싣지 못함
+X14,답함,1498,gov-lib-data/data/chongram-culture-center;gov-lib-data/data/population,경기 31개 문화원 lcgvSbsd(지자체 보조금) 합 20516245547원 ÷ 경기도 2024년 12월 시군 인구 합 13694685명. 단위 원
+X15,답할 수 없음,,culture-standard/data/lifelong-lecture,평생학습강좌 표준데이터에는 정원(PSNCPA)만 있고 신청자·수강자 수 칸이 없음
+X16,답함,3;2,gov-lib-data/data/localdata-performance_halls,"주소가 경기도인 292줄에서 LCPMT_YMD(인허가일) 2024년 3줄, CLSBIZ_YMD(폐업일) 2024년 2줄. 지금 상태와 상관없이 셈. 단위 곳"
+X17,답함,9.5,gov-lib-data/data/building,경기 213곳 가운데 사용승인연도가 빈 2곳을 뺀 211곳 중 1995년 이하 20곳. 건축물대장이 확인된 일부 도서관만 든 자료. 단위 %
+X18,답함,8000,gov-lib-data/data/chongram-museum,"fndnMnbdNm=사립, msmGradSprtnNm=1종·2종 362곳의 fyerVwngNope(연 관람인원) 가운데값, 0명 11곳 포함. 단위 명"
+X19,답함,4,gov-lib-data/data/ordinance;gov-lib-data/data/population,"종류=조례, 시군 조례 이름에 작은도서관이 없는 곳: 동두천시·양주시·의정부시·포천시. 광명시 조례는 ""작은 도서관""으로 띄어 썼으나 있는 것으로 봄(글자 그대로만 찾으면 5곳). 단위 곳"
+X20,답함,5.6,gov-lib-data/data/chongram-lib;gov-lib-data/data/population,서울특별시. ctmrCnt 합 52250034 ÷ 2024년 12월 인구 9331828명. 단위 번
