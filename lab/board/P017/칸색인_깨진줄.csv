@@ -1,0 +1,9 @@
+﻿저장소,자료id,자료,칸수,깨진칸수,까닭,되살린이름,시각낱말_뚜렷,시각낱말_가릴수없음,옛시각칸
+gov-lib-data,data/intl/ca,캐나다 정부 공개자료(open.canada.ca) 중 도서관·박물관·문화유산·예술 자료,42,2,수집 때 굳음,(외국어 글자 일부만 깨짐),,0,Average time in months required to complete the processing of a private archive - Temps moyen en mois requis pour completer le traitement d'une archive privee|Temps moyen en mois requis pour completer l'evaluation d'une archive privee - Average time in months to complete the evaluation of a private archive|Periode rapportee - Time reported
+gov-lib-data,data/intl/de,독일 정부 공개자료(GovData) 중 도서관·박물관·문화 자료,46,2,수집 때 굳음,(외국어 글자 일부만 깨짐),,0,time_index
+culture-files,data/15074123,경상남도 양산시_체육단체현황,6,6,수집 때 굳음,?(후보 356)|?(후보 4)|?(후보 0)|?(후보 0)|출처|데이터기준일자,,4,
+culture-files,data/15091503,경상북도 울진군_공공도서관 도서목록현황,4,4,수집 때 굳음,?(후보 356)|?(후보 433)|?(후보 352)|?(후보 92),,4,
+culture-files,data/15098395,서울특별시 강서구_강서구립도서관 소장도서 목록,7,7,수집 때 굳음,소장도서관명|?(후보 352)|?(후보 356)|출판사|?(후보 5)|청구기호|데이터기준일자,,5,
+culture-files,data/15139318,중소벤처기업진흥공단_중소벤처기업연수원 카드러닝 콘텐츠 현황,1,1,수집 때 굳음,?(후보 0),,1,
+culture-files,data/3034126,한국생명공학연구원 도서관 소장도서 리스트,6,6,수집 때 굳음,등록번호|?(후보 356)|출판사|출판년|?(후보 2)|?(후보 0),,1,
+culture-files,data/3072689,대전광역시 서구_갈마도서관 도서현황,3,3,수집 때 굳음,?(후보 356)|출판사|출판년,,1,
