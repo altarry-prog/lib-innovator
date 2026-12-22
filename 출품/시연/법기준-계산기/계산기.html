@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도서관 법 기준 계산기</title>
+<style>
+:root{--bg:#fff;--ink:#1c2326;--sub:#566268;--line:#ccd4d7;--soft:#f2f5f6;--key:#0b5c6b}
+@media(prefers-color-scheme:dark){:root{--bg:#161b1d;--ink:#e8edee;--sub:#a5b1b5;--line:#3a4549;--soft:#20282b;--key:#7fcad8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,"Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem;line-height:1.3;margin:0 0 8px}
+h2{font-size:1.15rem;margin:32px 0 8px}
+.sub{color:var(--sub);font-size:.92rem}
+fieldset{border:0;padding:0;margin:0 0 28px}
+legend{font-weight:700;font-size:1.15rem;margin:28px 0 4px;padding:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 20px}
+label{display:block;font-weight:600;font-size:.96rem}
+label small{display:block;font-weight:400;color:var(--sub)}
+input,select,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px}
+input,select{width:100%;margin-top:4px}
+button{cursor:pointer;margin:0 8px 8px 0}
+button.go{background:var(--key);color:var(--bg);border-color:var(--key);font-weight:700}
+:focus-visible{outline:3px solid var(--key);outline-offset:2px}
+.box{border-top:1px solid var(--line);padding:16px 0}
+.box h3{margin:0;font-size:1.05rem}
+.box p{margin:4px 0}
+.v{font-weight:700;color:var(--key)}
+.note{background:var(--soft);border-radius:6px;padding:12px 16px}
+</style>
+</head>
+<body><main>
+<h1>도서관 법 기준 계산기</h1>
+<p>우리 관의 값을 넣으면 도서관법 시행령 별표 5·6의 사서·장서 기준과 얼마나 차이 나는지 보여 줍니다.</p>
+<p class="note">식에 수를 대어 본 결과이고 <strong>법 위반 판정이 아닙니다.</strong> 지방자치단체는 사서 배치기준을 조례로 달리 정할 수 있습니다(별표 5 비고 4). 넣은 값은 이 화면 밖으로 나가지 않습니다.</p>
+<form id="f">
+<fieldset><legend>우리 관</legend><div class="grid">
+<label>설립<select name="설립"><option>지자체</option><option>교육청</option><option>국립</option><option>사립</option></select></label>
+<label>종류<select name="종류"><option>공공도서관</option><option value="어린이도서관">어린이·장애인·노인 등을 위한 도서관</option><option>작은도서관</option></select></label>
+<label>도서관 면적(㎡)<small>연면적 가운데 도서관서비스에 쓰는 부분. 모르면 비웁니다</small><input name="도서관면적" inputmode="decimal"></label>
+<label>건물 연면적(㎡)<small>도서관 면적을 모를 때만 씁니다</small><input name="연면적" inputmode="decimal"></label>
+<label>지금 사서 수(명)<input name="사서" inputmode="decimal"></label>
+<label>지금 도서관자료 수(점)<input name="장서" inputmode="numeric"></label>
+<label>이동도서관·스마트도서관 등 서비스 수<small>문체부 장관이 고시한 서비스. 없으면 0</small><input name="서비스" inputmode="numeric"></label>
+</div></fieldset>
+<fieldset><legend>우리 시·도</legend><p class="sub">시·군·구가 아니라 시·도 전체 값입니다.</p><div class="grid">
+<label>시·도 총인구(명)<input name="시도인구" inputmode="numeric"></label>
+<label>시·도의 공공도서관 수<small>아래 뺄 관까지 모두 센 수</small><input name="관수" inputmode="numeric"></label>
+<label>그중 작은도서관<small>법에서 말하는 관 수에는 안 들어갑니다. 위 수에 안 넣었으면 0</small><input name="작은" inputmode="numeric"></label>
+<label>그중 어린이·장애인·노인 도서관 등<small>관 수에서 뺍니다</small><input name="어린이등" inputmode="numeric"></label>
+<label>그중 운영하지 않는 관<small>위 두 가지에 든 관은 빼고 셉니다</small><input name="쉬는관" inputmode="numeric"></label>
+</div></fieldset>
+<button class="go" type="submit">계산하기</button><button type="button" id="ex">보기 넣기(지어낸 관)</button><button type="reset">비우기</button>
+</form>
+<section id="out" aria-live="polite"></section>
+</main>
+<script id="rules">
+// 도서관법 시행령 별표 5·6(시행 2026-12-03). 화면과 시험이 이 규칙을 함께 쓴다.
+// 수는 소수 넷째 자리까지 정수로 바꿔 셈한다(경계에서 반올림 어긋남이 없게).
+const 자리 = 10000n;
+function 수(v, 이름, o = {}) {
+  const s = String(v ?? "").trim();
+  if (s === "") return { 빔: true, 까닭: 이름 + " 값이 비어 있음" };
+  const m = /^(\d+|\d{1,3}(?:,\d{3})+)(?:\.(\d{1,4}))?$/.exec(s);
+  if (!m) return { 까닭: 이름 + " 값을 0 이상의 숫자(소수 넷째 자리까지)로 읽을 수 없음" };
+  const x = BigInt(m[1].replace(/,/g, "")) * 자리 + BigInt((m[2] || "").padEnd(4, "0"));
+  if (o.정수 && x % 자리) return { 까닭: 이름 + " 값이 정수가 아님" };
+  if (o.양수 && x === 0n) return { 까닭: 이름 + " 값이 0" };
+  return { x };
+}
+const 실수 = x => Number(x) / 10000;
+const 면적몫 = a => a >= 330n * 자리 ? Number((a - 330n * 자리) / (330n * 자리)) : 0;
+function 판정(지금, lo, hi, 뺄모름) {
+  if (지금.x === undefined || lo === null) return "계산 못 함";
+  const v = 실수(지금.x);
+  if (v < lo) return "기준에 못 미침";
+  if (뺄모름 || hi === null) return "계산 못 함";
+  return v >= hi ? "기준 이상" : "갈림";
+}
+function 계산(d) {
+  const 말 = [], 설립 = d.설립 || "지자체", 종류 = d.종류 || "공공도서관";
+  const 사서 = 수(d.사서, "지금 사서 수"), 장서 = 수(d.장서, "지금 도서관자료 수", { 양수: true });
+  const 면 = 수(d.도서관면적, "도서관 면적", { 양수: true }), 연 = 수(d.연면적, "건물 연면적", { 양수: true });
+  const 칸 = (lo, hi, 지금, 조문, 뺄) => ({ lo, hi, 지금: 지금 && 지금.x !== undefined ? 실수(지금.x) : null, 판정: 판정(지금 || {}, lo, hi, 뺄), 조문 });
+  if (설립 === "사립") {
+    const 없 = 조문 => ({ lo: null, hi: null, 지금: null, 판정: "대상 아님", 조문 });
+    return { 사서: 없("별표 5"), 장서: 없("별표 6 제2호"), 갈리는면적: "해당 없음", 말: ["사립 도서관은 이 계산기가 다루지 않습니다. 별표 5의 사서 기준과 별표 6의 공공도서관 자료 기준은 국공립에만 정해져 있습니다."] };
+  }
+  if (종류 === "작은도서관") return { 사서: 칸(1, 1, 사서, "별표 5 제2호"), 장서: 칸(1000, 1000, 장서, "별표 6 제2호나목"), 갈리는면적: "해당 없음", 말 };
+  // 공공도서관당 인구 수 (별표 5 비고 1·3, 별표 6 비고 1·3)
+  const 인구 = 수(d.시도인구, "시·도 총인구", { 정수: true, 양수: true }), 관 = 수(d.관수, "시·도의 공공도서관 수", { 정수: true, 양수: true });
+  let n = 관.x, 뺄모름 = false, 오류 = 인구.까닭 || 관.까닭 || null;
+  for (const [k, 이름] of [["작은", "작은도서관 수"], ["어린이등", "어린이도서관 등의 수"], ["쉬는관", "운영하지 않는 관 수"]]) {
+    const y = 수(d[k], 이름, { 정수: true });
+    if (y.빔) { 뺄모름 = true; 말.push(이름 + "를 비워 빼지 않고 셈했습니다. 실제 기준은 이보다 높을 수 있습니다."); }
+    else if (y.까닭) 오류 = 오류 || y.까닭;
+    else if (n !== undefined) n -= y.x;
+  }
+  if (!오류 && n <= 0n) 오류 = "뺄 관을 빼면 공공도서관이 남지 않음";
+  let 서 = 0, 서모름 = false;
+  if (종류 === "공공도서관") {                                    // 제1호나목은 "국공립 공공도서관"만 적음
+    const y = 수(d.서비스, "서비스 수", { 정수: true });
+    if (y.빔) { 서모름 = true; 말.push("서비스 수를 비워 0으로 셈했습니다. 서비스가 있으면 하나마다 사서 1명이 더해집니다."); }
+    else if (y.까닭) 오류 = 오류 || y.까닭; else 서 = 실수(y.x);
+  } else if (String(d.서비스 ?? "").trim() !== "" && Number(d.서비스) !== 0) 말.push("별표 5 제1호나목(서비스마다 사서 1명)은 '국공립 공공도서관'만 적고 있어 더하지 않았습니다. 다르게 읽힐 수 있으니 확인하세요.");
+  if (오류) { const 못 = (지금, 조문) => ({ ...칸(null, null, 지금, 조문), 까닭: 오류 }); return { 사서: 못(사서, "별표 5 제1호"), 장서: 못(장서, "별표 6 제2호"), 갈리는면적: null, 말: [...말, "계산 못 함: " + 오류] }; }
+  const 이만 = 20000n * n, A = 인구.x >= 이만 ? Number((인구.x - 이만) / 이만) : 0;
+  const 바닥 = 4 + A + 서;
+  let lo = 바닥, hi = null;
+  if (면.x !== undefined) lo = hi = 바닥 + 면적몫(면.x);
+  else if (!면.빔) 말.push(면.까닭);
+  else if (연.x !== undefined) { hi = 바닥 + 면적몫(연.x); 말.push("도서관 면적을 몰라, 면적 몫을 0명부터 연면적으로 셈한 값까지로 보았습니다."); }
+  else 말.push(연.빔 ? "도서관 면적과 연면적을 비워 면적 몫을 셈하지 못했습니다." : 연.까닭);
+  const 큰 = 인구.x >= 50000n * n ? 30000 : 인구.x >= 이만 ? 15000 : 10000;
+  let 갈 = null;
+  if (사서.x !== undefined) { const 남 = Math.floor(실수(사서.x) - 바닥); 갈 = 남 >= 0 ? 330 * (남 + 2) : "없음"; }
+  const q = Number(인구.x) / Number(n);
+  if (q < 5000 || q > 200000) 말.push("공공도서관당 인구가 흔한 크기를 벗어납니다. 시·군·구 값을 넣지 않았는지 보세요.");
+  return { 관당인구: q, 센관: 실수(n), 몫: { 기본: 4, 인구: A, 서비스: 서, 면적: 면.x !== undefined ? 면적몫(면.x) : null },
+    사서: 칸(lo, hi, 사서, "별표 5 제1호가목" + (서 ? "·나목" : ""), 뺄모름 || 서모름),
+    장서: 칸(큰, 큰, 장서, 종류 === "공공도서관" ? "별표 6 제2호가목" : "별표 6 제2호다목", 뺄모름), 새자료: 큰 / 10, 갈리는면적: 갈, 말 };
+}
+</script>
+<script>
+const $ = s => document.querySelector(s), 쓰 = x => x.toLocaleString("ko-KR", { maximumFractionDigits: 2 });
+function 줄(부모, 태그, 글, 반) { const e = document.createElement(태그); e.textContent = 글; if (반) e.className = 반; 부모.append(e); return e; }
+function 보이기(r) {
+  const o = $("#out"); o.replaceChildren(); 줄(o, "h2", "결과");
+  if (r.관당인구) 줄(o, "p", `공공도서관당 인구 ${쓰(r.관당인구)}명 (시·도 인구 ÷ ${쓰(r.센관)}관)`);
+  for (const [k, 이름, 단위] of [["사서", "사서", "명"], ["장서", "도서관자료", "점"]]) {
+    const x = r[k], b = 줄(o, "div", "", "box"); 줄(b, "h3", 이름); 줄(b, "p", x.판정, "v");
+    if (x.lo !== null) 줄(b, "p", `기준 ${x.hi === null ? 쓰(x.lo) + 단위 + "부터(위 끝 모름)" : x.lo === x.hi ? 쓰(x.lo) + 단위 : 쓰(x.lo) + "~" + 쓰(x.hi) + 단위}` + (x.지금 === null ? "" : ` / 지금 ${쓰(x.지금)}${단위}`));
+    if (x.lo !== null && x.지금 !== null && x.지금 < (x.hi ?? x.lo)) { const a = Math.max(0, x.lo - x.지금), c = (x.hi ?? x.lo) - x.지금; 줄(b, "p", `차이 ${a === c ? 쓰(a) : 쓰(a) + "~" + 쓰(c)}${단위}` + (x.hi === null ? " 이상" : "")); }
+    if (k === "사서" && r.몫) 줄(b, "p", `기본 4명 + 인구 몫 ${r.몫.인구}명 + 면적 몫 ${r.몫.면적 ?? "모름"}${r.몫.면적 === null ? "" : "명"} + 서비스 몫 ${r.몫.서비스}명`, "sub");
+    if (k === "사서" && typeof r.갈리는면적 === "number") 줄(b, "p", `도서관 면적이 ${쓰(r.갈리는면적)}㎡보다 작으면 지금 사서 수로 위 식을 채웁니다.`);
+    if (k === "사서" && r.갈리는면적 === "없음") 줄(b, "p", "도서관 면적이 아무리 작아도 지금 사서 수로는 위 식을 채우지 못합니다.");
+    if (k === "장서" && r.새자료) 줄(b, "p", `해마다 새로 모을 자료 기준은 ${쓰(r.새자료)}점입니다.`);
+    줄(b, "p", "근거: 도서관법 시행령 " + x.조문, "sub");
+  }
+  for (const m of r.말) 줄(o, "p", m, "note");
+  줄(o, "p", "법 위반 판정이 아닙니다. 조례로 달리 정한 기준이 있는지 따로 보세요.", "sub");
+}
+$("#f").addEventListener("submit", e => { e.preventDefault(); 보이기(계산(Object.fromEntries(new FormData(e.target)))); });
+$("#f").addEventListener("reset", () => $("#out").replaceChildren());
+$("#ex").addEventListener("click", () => { const v = { 도서관면적: "", 연면적: "2500", 사서: "6", 장서: "20000", 서비스: "0", 시도인구: "1000000", 관수: "24", 작은: "3", 어린이등: "1", 쉬는관: "0" }; for (const k in v) $("#f").elements[k].value = v[k]; $("#f").requestSubmit(); });
+</script>
+</body></html>
