@@ -1,0 +1,41 @@
+﻿번호,물음,쓸_표
+1,호주 퀸즐랜드주 공공도서관 통계에서 지자체들의 1인당 도서관 운영비 평균(지자체마다 한 표씩)은 2023-24년에서 2024-25년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2023-24.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2024-25.csv.gz
+2,호주 퀸즐랜드주 공공도서관 통계에서 지자체 한 곳의 평균 장서(전체 자료)는 2017-18년에서 2018-19년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2017-18.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2018-19.csv.gz
+3,호주 퀸즐랜드주 공공도서관 통계에서 도서관(분관·이동도서관 포함)은 2017-18년에서 2018-19년 사이 몇 곳 늘거나 줄었나?,data/intl/au-queensland-libraries-2010-2025/branch_2017-18.csv.gz ; data/intl/au-queensland-libraries-2010-2025/branch_2018-19.csv.gz
+4,캐나다 퀘벡주 공공도서관 통계에서 누리집 방문(온라인 방문) 합계는 2012년에서 2013년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2012.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2013.csv.gz
+5,우리나라 주민등록 인구 표에서 부산 해운대구 인구는 2022년 12월에서 2025년 12월 사이 몇 % 바뀌었나?,data/population/by_sigungu_202212.csv ; data/population/by_sigungu_202512.csv
+6,호주 퀸즐랜드주 공공도서관 통계에서 Sunshine Coast Regional Council 의 전체 장서는 2012-13년에서 2015-16년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2012-13.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2015-16.csv.gz
+7,캐나다 퀘벡주 공공도서관 통계에서 도서관은 2012년에서 2013년 사이 몇 곳 늘거나 줄었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2012.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2013.csv.gz
+8,캐나다 퀘벡주 공공도서관 통계에서 온라인 방문 수를 적어 낸 도서관의 평균 온라인 방문 수는 2007년에서 2008년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2007.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2008.csv.gz
+9,호주 퀸즐랜드주 공공도서관 통계에서 Rockhampton Regional Council 의 도서관(분관·이동도서관 포함)은 2012-13년에서 2013-14년 사이 몇 곳 늘거나 줄었나?,data/intl/au-queensland-libraries-2010-2025/branch_2012-13.csv.gz ; data/intl/au-queensland-libraries-2010-2025/branch_2013-14.csv.gz
+10,호주 퀸즐랜드주 공공도서관 통계에서 공공도서관을 운영하는 지자체는 2017-18년에서 2018-19년 사이 몇 곳 늘거나 줄었나?,data/intl/au-queensland-libraries-2010-2025/council_2017-18.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2018-19.csv.gz
+11,호주 퀸즐랜드주 공공도서관 통계에서 책 장서 합계는 2013-14년에서 2017-18년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2013-14.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2017-18.csv.gz
+12,호주 퀸즐랜드주 공공도서관 통계에서 도서관(분관·이동도서관 포함)은 2019-20년에서 2020-21년 사이 몇 곳 늘거나 줄었나?,data/intl/au-queensland-libraries-2010-2025/branch_2019-20.csv.gz ; data/intl/au-queensland-libraries-2010-2025/branch_2020-21.csv.gz
+13,호주 퀸즐랜드주 공공도서관 통계에서 도서관 직원(전일제 환산) 합계는 2014-15년에서 2016-17년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2014-15.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2016-17.csv.gz
+14,캐나다 퀘벡주 공공도서관 통계에서 Laval 도서관의 운영 지출 합계는 2016년에서 2019년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2016.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2019.csv.gz
+15,호주 퀸즐랜드주 공공도서관 통계에서 지자체 한 곳의 평균 도서관 직원(전일제 환산)은 2023-24년에서 2024-25년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2023-24.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2024-25.csv.gz
+16,캐나다 퀘벡주 공공도서관 통계에서 문화·교육 프로그램 횟수 합계는 2013년에서 2014년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2013.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2014.csv.gz
+17,호주 퀸즐랜드주 공공도서관 통계에서 실물 자료(책·CD·DVD 등) 대출 합계는 2013-14년에서 2016-17년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2013-14.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2016-17.csv.gz
+18,호주 퀸즐랜드주 공공도서관 통계에서 전자자료 검색·내려받기(Retrievals and downloads)는 2023-24년에서 2024-25년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2023-24.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2024-25.csv.gz
+19,캐나다 퀘벡주 공공도서관 통계에서 통계에 실린 도서관은 2014년과 2015년에 각각 몇 곳이고 몇 곳 늘거나 줄었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2014.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2015.csv.gz
+20,캐나다 퀘벡주 공공도서관 통계에서 전체 대출 합계는 2008년에서 2009년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2008.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2009.csv.gz
+21,호주 퀸즐랜드주 공공도서관 통계에서 2012-13년보다 2022-23년에 도서관 자료를 더 많이 빌려 갔나? 전체 대출은 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2012-13.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2022-23.csv.gz
+22,호주 퀸즐랜드주 공공도서관 통계에서 디지털 활용을 돕는 프로그램 횟수는 2023-24년에서 2024-25년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2023-24.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2024-25.csv.gz
+23,호주 퀸즐랜드주 공공도서관 통계에서 Tablelands Regional Council 의 전체 대출은 2012-13년에서 2014-15년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2012-13.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2014-15.csv.gz
+24,호주 퀸즐랜드주 공공도서관 통계에서 Cairns Regional Council 의 봉사 인구는 2012-13년에서 2014-15년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2012-13.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2014-15.csv.gz
+25,캐나다 퀘벡주 공공도서관 통계에서 2020년 통계에는 있었는데 2021년 통계에서 빠진 도서관은 몇 곳인가?,data/intl/ca-quebec-libraries-2007-2025/quebec_2020.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2021.csv.gz
+26,캐나다 퀘벡주 공공도서관 통계에서 도서관에서 인터넷을 쓴 횟수 합계는 2015년에서 2016년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2015.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2016.csv.gz
+27,우리나라 주민등록 인구 표에서 서울특별시 인구는 2022년 12월에서 2025년 12월 사이 몇 % 바뀌었나?,data/population/by_sigungu_202212.csv ; data/population/by_sigungu_202512.csv
+28,캐나다 퀘벡주 공공도서관 통계에서 지역센터(CRSBP) 11곳의 대출 합계는 2012년에서 2013년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2012.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2013.csv.gz
+29,호주 퀸즐랜드주 공공도서관 통계에서 봉사 인구 합계는 2014-15년에서 2017-18년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2014-15.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2017-18.csv.gz
+30,캐나다 퀘벡주 공공도서관 통계에서 중앙도서관(본관)의 주당 평균 여는 시간은 2007년에서 2008년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2007.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2008.csv.gz
+31,캐나다 퀘벡주 공공도서관 통계에서 전자자료(데이터베이스) 접속 횟수 합계는 2014년에서 2015년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2014.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2015.csv.gz
+32,우리나라 주민등록 인구 표에서 경기도 인구 합계는 2023년 12월에서 2024년 12월 사이 몇 % 바뀌었나?,data/population/by_sigungu_202312.csv ; data/population/by_sigungu_202412.csv
+33,호주 퀸즐랜드주 공공도서관 통계에서 평생학습 프로그램 횟수는 2023-24년에서 2024-25년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2023-24.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2024-25.csv.gz
+34,캐나다 퀘벡주 공공도서관 통계에서 도서관 건물 넓이 합계는 2018년에서 2019년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2018.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2019.csv.gz
+35,호주 퀸즐랜드주 공공도서관 통계에서 주 전체 대출 합계는 2017-18년에서 2018-19년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2017-18.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2018-19.csv.gz
+36,캐나다 퀘벡주 공공도서관 통계에서 종이책 대출 합계는 2013년에서 2014년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2013.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2014.csv.gz
+37,캐나다 퀘벡주 공공도서관 통계에서 종이책 장서 합계는 2023년에서 2024년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2023.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2024.csv.gz
+38,호주 퀸즐랜드주 공공도서관 통계에서 참고질문 수를 적어 낸 지자체의 평균 참고질문 수는 2018-19년에서 2019-20년 사이 몇 % 바뀌었나?,data/intl/au-queensland-libraries-2010-2025/council_2018-19.csv.gz ; data/intl/au-queensland-libraries-2010-2025/council_2019-20.csv.gz
+39,우리나라 주민등록 인구 표에서 대구광역시 인구는 2022년 12월에서 2023년 12월 사이 몇 % 바뀌었나?,data/population/by_sigungu_202212.csv ; data/population/by_sigungu_202312.csv
+40,캐나다 퀘벡주 공공도서관 통계에서 퀘벡시(Québec) 도서관의 전체 대출은 2015년에서 2018년 사이 몇 % 바뀌었나?,data/intl/ca-quebec-libraries-2007-2025/quebec_2015.csv.gz ; data/intl/ca-quebec-libraries-2007-2025/quebec_2018.csv.gz
