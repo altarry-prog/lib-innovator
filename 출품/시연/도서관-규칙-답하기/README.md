@@ -2,6 +2,8 @@
 
 **상태: 첫 시험은 통과하지 못했다(맞음 107/120, 89.2%, 선은 90%). 고친 판을 새 도시 20곳에 돌린 둘째 시험은 선을 넘었고, 정답을 따로 만든 채점 두 번이 같은 판정이다. 그러나 조문을 통째로 읽은 AI 에게 졌다. 그래서 찾기 프로그램을 장점으로 내세우지 않는다.** 남긴 것은 [시키는 법과 맞혀 본 기록 한 장](한장.md)이다. (2026-12-23)
 
+> **점수의 뜻**: 몇 권·며칠·연장은 숫자까지, 누가·늦으면·잃어버리면은 **근거 조를 찾았는지만** 맞대어 합친 것이다. 자격·연체·분실 조항의 뜻풀이는 채점하지 않았다. 그 조항은 사서가 원문에서 읽는다.
+
 ## 문제
 책을 몇 권, 며칠 빌릴 수 있는지, 옆 도시 사람도 빌릴 수 있는지는 도시마다 조례와 시행규칙에 따로 적혀 있다. 이용자는 이 글을 찾아 읽기 어렵다. AI 에게 물으면 그럴듯한 숫자를 지어낼 수 있고, 어느 조문에서 나온 답인지 모르면 사서도 확인하기 어렵다.
 - 도서관 자치법규(작은도서관 등은 뺌)가 있는 시군구 215곳 가운데 207곳의 본문에 "대출"이 나온다(C092-03 확인. 명단 `시군구-명단.csv`).
@@ -9,7 +11,7 @@
 ## 해법
 여섯 가지 물음(누가·몇 권·며칠·연장·늦으면·잃어버리면)에 **값과 근거 조문을 함께** 낸다. 조문에 없으면 "조문에 없음"이라고 한다.
 - 프로그램: `code/시연_도서관규칙.py`. 전국 자치법규 본문에서 조를 찾아 값을 뽑는다. AI 가 연습 도시와 첫 시험 도시를 보며 만든 찾기 규칙이고, 돌릴 때 AI 를 부르지는 않는다.
-- 다음 판: `지시문.md`. AI 가 본문을 읽고 답하고, 근거 문장이 원문에 글자 그대로 있는지 기계가 확인한다. 아직 안 돌렸다.
+- 다음 판: `지시문.md`. AI 가 본문을 읽고 답하고, 근거 문장이 원문에 글자 그대로 있는지 기계가 확인한다. 이 꼴로는 안 돌렸다. 조문을 통째로 준 AI 가 이미 거의 다 맞혀, 새로 만들 까닭이 약하다.
 
 ### 부천시로 돌린 것 (C092-02, 확인)
 | 물음 | 답 | 근거 |
@@ -51,16 +53,16 @@
 | 법령비서 시범 운영([보도](https://biz.sbs.co.kr/amp/article/20000322157)) | 공무원이 내부망에서 씀. 자치법규도 다룸 | 이용자와 사서가 쓰는 도서관 규칙만 다룸. 맞은 비율과 헛근거를 재서 내놓음 |
 | 법제처 생성형 AI 법령검색 구축([보도](https://biz.sbs.co.kr/amp/article/20000319171)) | 국민용, 2027년 7월 개통 예정으로 읽힘. 자치법규를 답하는지는 기사에 없음 | 개통하면 겹칠 수 있다. **가장 큰 위험** |
 | 미국 버지니아비치 도서관 챗봇([소개](https://www.urbanlibraries.org/innovations/vbpl-chatbot-page), 이번에 원문을 다시 열지 않음) | 한 도서관의 이용 안내 | 전국의 조문을 같은 여섯 물음으로 맞춤 |
-| 해커톤 [2022년 최우수상](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=28&page=1&menuLevel=2&menuNo=25) "AI 캐릭터 기반 대화형 키오스크" | 제목만 봄 | 기기나 캐릭터가 아니라 근거를 붙인 규칙 자료와 시험이 중심. **"AI 안내 챗봇"으로 소개하면 비슷해 보일 수 있다** |
+| 해커톤 [2022년 최우수상](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=28&page=1&menuLevel=2&menuNo=25) "AI 캐릭터 기반 대화형 키오스크", 같은 해 [입선](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=25&searchCategory=&page=2&searchType=&searchWord=&menuLevel=2&menuNo=25) "도시리: 도서관 AI 챗봇" | 앞의 것은 기사로, 뒤의 것은 제목만 봄. **뒤의 것과 겹침이 가장 크다** | 기기나 캐릭터가 아니라 근거를 붙인 규칙 자료와 시험이 중심. **"AI 안내 챗봇"으로 소개하면 비슷해 보일 수 있다** |
 
-[2023](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=1711&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=25)·[2024](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=1794&page=1&menuLevel=2&menuNo=25)·[2025년](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=1853&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=25) 수상작과 2021년 입선작은 제목에서 같은 것을 못 찾았다. 2026년 수상작, 2021년 본상, 2022년 입선은 아직 못 봤다.
+[2023](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=1711&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=25)·[2024](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=1794&page=1&menuLevel=2&menuNo=25)·[2025년](https://www.clip.go.kr/base/board/read?boardManagementNo=21&boardNo=1853&searchCategory=&page=1&searchType=&searchWord=&menuLevel=2&menuNo=25) 수상작과 2021년 수상작은 제목에서 같은 것을 못 찾았다. 2026년 것은 여섯 가운데 하나만 봤다(납본 보상, 겹치지 않음). 모은 31건은 `출품/공모전별/해커톤.md` 4절에 있다.
 
 ### 더 찾아본 사례 (2026-12-23 01시대)
 - **서울대 중앙도서관 AI 챗봇**([보도](https://www.venturesquare.net/961813)): 대출·반납·상호대차를 답하고 관련 링크를 붙인다. 보도에 맞은 비율은 없다. 이 안은 답마다 조 번호를 붙이고 맞은 비율을 내놓는다.
 - **미국 리먼 칼리지 도서관 챗봇**([논문 미리보기](https://preprint.press.jhu.edu/portal/sites/default/files/06_25.4ehrenpreis.pdf)): 실제 대화를 뽑아 채점했고 틀린 답이 많았다고 적었다. 이 안은 지난 대화가 아니라, 정답을 먼저 굳힌 문항으로 내놓기 전에 시험한다.
 - **미국 대학 학사 규정 안내 "Carolina Guide"**([arXiv 2606.28360](https://arxiv.org/abs/2606.28360), 심사 전 논문): 답마다 근거 문서를 붙이고 근거가 없으면 거절한다. **생각이 가장 비슷하다.** 한 대학의 규정이고, 이 안은 도시마다 다른 자치법규를 같은 여섯 물음으로 맞춘다. "근거를 붙인다"는 것만으로는 새롭다고 할 수 없다.
 
-해커톤 요강은 2021~2025년 수상작과 같거나 비슷한 것을 뽑지 않는다([공모 글](https://thinkyou.co.kr/contest/60353)). 2026년 수상작은 이번에도 못 찾았다.
+해커톤 요강은 2021~2025년 수상작과 같거나 비슷한 것을 뽑지 않는다([공모 글](https://thinkyou.co.kr/contest/60353)). 2026년 수상작 다섯은 아직 모른다. **챗봇 수상작과 겹쳐 이 안을 앞세우지 않는다.** 넣더라도 "우리 프로그램이 진 기록"으로만 쓴다.
 
 ## 정책으로 쓰려면
 - **사실**: 자치법규 본문은 저작권 보호를 받지 않는 공공 자료이고 국가법령정보센터에서 받을 수 있다.

@@ -1,7 +1,7 @@
 # I3: IFLA Impact and Innovation Fund
 
 > **제출 주체 확인 전 (submitting member not yet confirmed) — IFLA 회원 자격과 한 건 제한은 사용자와 기관이 정한다.**
-> 본 날: 2026-12-23(아홉째 판, 08시 바퀴에 글만 고침. 공고는 06시에 봄). **2027년 공고: 없음(2026-12-23 확인).** 이번에는 새 소식 12-08~12-22 글 20개의 제목을 봤고 I3 이야기가 없었다 [14]. 04시에는 11-25~12-08 글 20개를 봤다. 이 기금이 2027년에도 열리는지도 확인 못 함. 아래는 2026년 회차 규칙이다.
+> 본 날: 2026-12-23(열째 판, 09시 바퀴). **2027년 공고: 검색에서 못 찾음(09시에 두 가지로 다시 검색).** 06시에는 새 소식 12-08~12-22 글 20개의 제목을 봤고 I3 이야기가 없었다 [14]. 04시에는 11-25~12-08 글 20개를 봤다. 이 기금이 2027년에도 열리는지도 확인 못 함. 아래는 2026년 회차 규칙이다.
 
 ## 1. 2026년 회차 [1]
 | | |
@@ -42,6 +42,8 @@
 2. **나라를 넘고, 다른 곳이 가져다 쓸 수 있는 일.** 리투아니아 안이 좋게 평가된 까닭으로 보도된 것이 여러 나라가 걸친 점, 넓게 옮겨 쓸 수 있는 점, IFLA 전문 분과와 함께한 점이다 [3].
 3. **문제가 분명하고 잴 계획이 있는 일.** Alignment·Innovation·Impact 를 가장 크게 보고, Impact 는 문제 정의와 재는 계획·지표를 묻는다 [1].
 
+**"잴 수 있는 결과"를 어떤 꼴로 바라나** (09시 바퀴, 공고를 옮긴 글 [20]): 문제를 뚜렷이 적고, 할 수 있는 점검·평가 계획을 두고, **한 일(outputs)과 달라진 것(outcomes)을 둘 다** 재는 지표를 적으라고 한다. 수여도 되고 글이어도 된다. 뽑힌 세 곳에서 찾은 숫자는 거의 한 일 쪽이다(사람 52명, 나라 14, 도서관 6). 달라진 것의 숫자는 못 찾았다. 그래서 4절의 잴 것 표에 두 갈래를 나눠 적었다.
+
 **우리에게 주는 뜻**: "AI 도구"가 아니라 **"사서가 몇 안 되는 도서관"** 을 앞에 둔다. 아래 초안은 그렇게 고쳤다. 다른 나라 도서관 한 곳이 같은 방법을 써 보는 일은 아직 빈칸이다. 짝을 찾는 연락은 사용자 몫이다.
 
 ## 3. 낼 때 걸리는 것
@@ -49,7 +51,7 @@
 - 일부 원천은 이용조건 때문에 CC BY 로 다시 낼 수 없다. 산출물에는 방법·코드·우리가 쓴 글만 넣고, 자료는 주소로 잇는다.
 - 틀은 정식 시험 전이고 현장 이용 기록이 없다. Impact 에서 가장 약하다.
 
-## 4. 영어 초안 (아홉째 판)
+## 4. 영어 초안 (열째 판)
 > 대괄호 번호는 연구실 근거 번호다. 번호는 모두 2026-12-23 08시대에 장부에서 `확인`인지 다시 봤다. **낼 때 번호를 지우고, 그때도 `확인`인지 다시 본다.** 양식을 못 봐서 차례는 우리가 정했다.
 
 **Submitting member not yet confirmed.**
@@ -80,6 +82,8 @@ We did not build a new AI system. We wrote a working procedure for systems that 
 
 This builds on existing work, and comparing first is not our idea alone. The UK Local Government Association's AI Evaluation Toolkit asks councils to consider non-AI options, record a baseline and agree success criteria before a pilot [19]. The American Library Association's 2026 guidance asks libraries to weigh benefits, risks and non-AI alternatives before adoption, and treats not adopting as a legitimate choice [6]. The Library of Congress has tested AI models on cataloguing: titles and authors were extracted at about 85% accuracy, subject headings and genres at or below 50%, and it recommends keeping people in the process [7]. The Library's AI planning framework also calls for experiments and quality baselines before implementation [9]. Outside libraries, Canada's federal directive on automated decision-making requires a published impact assessment and accuracy testing before a system goes into production [10]. We would carry this kind of testing to everyday tasks in small public libraries, in a form they can reuse.
 
+Sharing AI instructions is not new either. The UK government's AI Knowledge Hub publishes prompts submitted by public servants, some marked "verified" [21]. The London Office of Technology and Innovation is piloting a shared prompt library for councils [22]. The South Dakota State Library offers sample prompts for public librarians [23]. In the pages we read, none shows how often a prompt gave the right answer, or which tasks were judged unsuitable.
+
 What we would add is the shared, task-by-task record: a library can see not only a suggestion, but the instruction used, the test it had to pass and the ideas that failed. Two efforts come close. Deakin University Library in Australia publishes its evaluations of AI research tools and plans regular reviews [17]. The Center for Research Libraries has a concept note for a shared AI testbed, with results recorded in comparable formats [18]. In the pages we read, neither describes pass marks written in advance against a non-AI method, or publishing the instructions used. We have not made a full search. Another neighbour we know of is a 2026 IFLA congress paper on a human–AI workflow for local news archives in small libraries, where AI does repetitive collecting and librarians validate the results [4]. It shares our principle that librarians decide. Our focus is different: testing proposals for how a library is run.
 
 ### Measurable outcomes
@@ -89,38 +93,42 @@ These are outcomes of our own testing. None is an outcome in a library.
 - **A timetable study of one city, including the result that weakens it.** We counted residents of neighbourhoods lying entirely more than 1.5 km from any library open at 8 p.m. on the worst weekday. Counting public libraries only, changing the closing day of two libraries cuts this from 178,230 to 111,226. [C032-04] Once small community libraries are counted, the change is only from 94,208 to 91,055. [C060-11] These are calculations from published opening hours and straight-line distance, not numbers of users. Results differ when reading-room and lending-room hours are separated.
 - **Four ideas that did not pass their own tests.** A tool for choosing which libraries to open late did no better than a simple step-by-step rule on the main measure in all 12 settings tried. [C088-05] A forecast of when book-request records would pause placed 20 of 29 libraries within seven days, exactly as many as the best simple method. [C090-02] A tool for sharing out weekly closing days gave the same number of neighbouring libraries closed on the same day as a simple step-by-step rule in all 58 areas compared. [C088-10] A new form for recording withdrawn books reduced silent errors by only 0.28 percentage points compared with one line of guidance, in made-up records; the pass mark was 2. [C069-50]
 - **A fifth idea closed at its own pass mark.** A priority order for placing school librarians did better than the best simple method by 4.65 percentage points. The pass mark was 5, so we closed it. [C093-06]
-- **A tool of ours that lost to a plain AI request.** On 120 questions about borrowing rules in library by-laws, an AI system given the full text matched the answer key on 119 and the program we had built on 114. [C092-04] The answer key was made by an AI checker, not by a librarian. The AI assistants we asked in later rounds could all see our lab's general working rules, so this should not be read as an unaided baseline.
+- **A tool of ours that lost to a plain AI request.** On 120 questions about borrowing rules in library by-laws, an AI system given the full text matched the answer key on 119 and the program we had built on 114. [C092-04] The score combines finding the right article (who may borrow, late returns, lost books) with giving the right number (how many books, how many days, renewal); it does not test how the eligibility, overdue or lost-book rules were interpreted, and a librarian should read those articles in the source. The answer key was made by an AI checker, not by a librarian. The AI assistants we asked in later rounds could all see our lab's general working rules, so this should not be read as an unaided baseline.
 - **What this says about delegating to AI, so far.** Answering from a by-law supplied in full looks suitable for delegation with a check. In the other tests a simpler method was enough or our tool fell short, so there was no reason to add it. Those tests do not show that AI fails at these tasks. **We have not yet measured any task that should stay with people.** A test is being prepared.
 - **An idea closed before anything was built.** The question was which article a by-law should add next. Listing the articles most common in similar by-laws already matched 25 of 43 later amendments (58.1%), above the 40% pass mark set for a new tool. [C099-02]
 - **Worked examples of a closing-day page.** We made one each for Haeundae (Busan), Songpa (Seoul) and Bucheon. Bucheon turned out to be a model, not a problem: its 16 public libraries already spread their closing days, and the city rules list each library by name. [C088-21] Three pairs of nearest neighbours still close on the same weekday; moving two libraries would bring this to none. [C088-22] We have not discussed this with any of the three, and have not checked it against library websites.
 - **Solutions we count as successful: none.** Some tests did meet the pass marks set for them. We do not count them, because the test proved too weak, or because a simple method or a plain AI request did as well or better.
 
-**Done, but without confirmed figures** (grading notes only, so no numbers are given)
-- In all we have worked on seventeen cases. Thirteen were closed or withdrawn, eight of them before we built anything. Four are still running.
+**Done, but without confirmed figures** (mostly grading notes; no numbers are given)
+- In all we have worked on seventeen cases. Thirteen were closed or withdrawn, eight of them before we built anything. One (closing days) is finished as a set of worked examples, and three are still running.
 - Plain AI requests were enough for made-up staff rosters, for finding the by-law article that sets closing days, and for national staffing and collection standards. We dropped or did not build tools for these.
 - Some ideas could not be tested fairly: plain-language course notices showed no confirmed errors to improve on, and no reliable answer key could be made for libraries about to open. Others had too little to report, such as differences between two lists of cultural facilities.
-- **One task where the simple method may not be enough (verification under way).** The task is to flag small community libraries whose operation can no longer be confirmed two years later. Four plain AI requests each did better than ranking libraries by fewest users, by more than the margin set in advance. Our own solution did no better than those requests, so we keep the instruction and its test record, not a tool. The answers from an even earlier run were not kept and nobody could recheck it, which is one reason we now store the instruction and the answers together. We withhold the figures because the reuse terms of the source are not confirmed. The flag does not mean closure and should not be used to withdraw support.
-- A task on flagging public tenders likely to fail has been tried with simple methods only. The comparison with plain AI requests is still to come.
+- **One task where the simple method was not enough.** The task is to flag small community libraries whose operation can no longer be confirmed two years later. Three scoring rules written by plain AI requests each did better than the best of three simple rankings by more than the margin set in advance; a second calculation confirmed this. [C105-05] In our grading notes, our own solution did no better than those requests, so we keep the instruction and its test record, not a tool. The answers from an even earlier run were not kept and nobody could recheck it, which is one reason we now store the instruction and the answers together. We withhold the figures because the reuse terms of the source are not confirmed. The flag does not mean closure and should not be used to withdraw support.
+- On flagging public tenders likely to fail, three AI requests that were given past data did better than the simple method, while three that wrote a rule without seeing data did not. Our own solution did no better than the first three. This is why the record must say what data the AI was given, not only what it was asked. One lesson: fields that appear to be filled in after the outcome is known can make a forecast look better than it is.
 
 **What we do not have**
 - **No library has used this in daily work. We have no field results:** no evidence of more use, time saved or better services.
 - We have not shown that our tools or procedure do better than one plain request to an AI system. In the small comparisons made so far our tools were equal or worse. The full procedure, from finding a problem to a solution, has not been compared.
 - No librarian has tried the guide, no partner library has taken part, and no test has been repeated in a second year.
-- **Sharing between libraries has not been tried.** We have filled in the one-page record for two tasks ourselves, in Korean. Nobody outside our team has filled one in or used one. One of the two still rests on figures being verified.
+- **Sharing between libraries has not been tried.** We have filled in the one-page record for two tasks ourselves, in Korean. Nobody outside our team has filled one in or used one. For one of the two we cannot publish the figures, because the reuse terms of the source are not confirmed.
 - We have no record of AI use (tokens) or cost, so the running cost is unknown. We have not measured librarians' checking time either.
 
 **What the grant would let us measure** (targets to be agreed with partner libraries before the start)
 
-| Question | Measure | How |
-|---|---|---|
-| Does it save staff time? | Minutes per task, with and without the procedure | Same tasks, order varied between librarians |
-| Are the answers right? | Errors found against the source documents | Checked by a librarian who did not run the task |
-| Which tasks can be delegated? | Share of tasks placed in each of the three groups; agreement between two libraries testing the same task | Pass marks set in advance; two people make the answer key separately |
-| Is it useful? | Proposals accepted, changed or rejected, with reasons | Decision log kept by each library |
-| Does anything change for users? | Decisions adopted; where adopted, use before and after | Library's own totals, no personal records |
-| Does the comparison change decisions? | Plans or tools dropped, changed or kept after the comparison | Decision written down before and after seeing the record |
-| Can others repeat it? | Whether a library outside the team completes a cycle using only the guide | At least one library, ideally in another country |
-| Does it get passed on? | Number of colleagues or other libraries each partner goes on to show; how many then complete a comparison | Short follow-up before the final report |
+The 2026 call asked for indicators of both outputs (what was done) and outcomes (what changed).
+
+| Question | Type | Measure | How |
+|---|---|---|---|
+| Does it save staff time? | Outcome | Minutes per task, with and without the procedure | Same tasks, order varied between librarians |
+| Are the answers right? | Outcome | Errors found against the source documents | Checked by a librarian who did not run the task |
+| Which tasks can be delegated? | Output | Share of tasks placed in each of the three groups; agreement between two libraries testing the same task | Pass marks set in advance; two people make the answer key separately |
+| Is it useful? | Outcome | Proposals accepted, changed or rejected, with reasons | Decision log kept by each library |
+| Does anything change for users? | Outcome | Decisions adopted; where adopted, use before and after | Library's own totals, no personal records |
+| Does the comparison change decisions? | Outcome | Plans or tools dropped, changed or kept after the comparison | Decision written down before and after seeing the record |
+| Can others repeat it? | Outcome | Whether a library outside the team completes a cycle using only the guide | At least one library, ideally in another country |
+| Does it get passed on? | Output, then outcome | Number of colleagues or other libraries each partner goes on to show; how many then complete a comparison | Short follow-up before the final report |
+
+Two simple output counts would be reported as well: librarians who took part, and one-page records published, including those that say "do not delegate".
 
 A change in library use may not be visible within one grant period. We would report that plainly.
 
@@ -155,7 +163,7 @@ The 2026 call named information integrity and digital skills among its interests
 | Criterion | What we can say now | Gap |
 |---|---|---|
 | Alignment | Information integrity and support for small teams | Name the relevant goals once the call is open |
-| Innovation | A shared record for each task: instruction, test and failures kept together | Library associations and governments already ask for comparison and testing; our part is small libraries, everyday tasks and the shared record. No tool of ours has beaten a plain AI request |
+| Innovation | A shared record for each task: instruction, test and failures kept together | Library associations and governments already ask for comparison and testing, and some already share prompts; our part is small libraries, everyday tasks and the shared record. No tool of ours has beaten a plain AI request |
 | Impact | Clear group and measures | **No field results. Weakest point** |
 | Partnership | None confirmed; the partner's part is now described step by step | At least one partner library, ideally abroad; an IFLA section |
 | Sustainability | Designed as a yearly routine tied to annual statistics; a regional library could run it for smaller ones | Not repeated yet; named owner after the grant; running cost |
@@ -189,7 +197,7 @@ Not included: general overheads, large equipment and construction, which the 202
 - **Legal misreading:** outputs point to the article and do not give legal opinions.
 
 ## 5. 스스로 매긴 점수 — 둘째 판 (2026-12-23 03시, 낼 글에는 넣지 않음)
-> **가장 새 점수는 06시 바퀴에 글을 쓰지 않은 검증원이 일곱째 판에 매긴 8 / 21(크게 보는 셋 4 / 9)이다.** 아래 03시 표와 다른 것은 Partnership 0 → 1 하나다. 눈금을 글자대로 읽어 "계획이 있음"을 1로 친 것이고 **짝은 여전히 없다.** 여덟째·아홉째 판은 아직 아무도 매기지 않았다.
+> **가장 새 점수는 06시 바퀴에 글을 쓰지 않은 검증원이 일곱째 판에 매긴 8 / 21(크게 보는 셋 4 / 9)이다.** 아래 03시 표와 다른 것은 Partnership 0 → 1 하나다. 눈금을 글자대로 읽어 "계획이 있음"을 1로 친 것이고 **짝은 여전히 없다.** 여덟째~열째 판의 점수는 이 글에 없다(09시 바퀴의 검증원-6 이 매긴다).
 2026년 공고의 기준 일곱 [1]으로 매겼다(이번에 공고를 다시 읽어 기준을 맞댔다). **배점은 공고에서 확인하지 못했고, 아래 0~3점은 우리가 정한 눈금이다.** IFLA 의 점수가 아니다. 초안을 쓴 E2 자리가 매겼다.
 눈금: 0 = 없음 · 1 = 말이나 계획만 있음 · 2 = 확인된 근거가 일부 있음 · 3 = 근거가 충분하고 바깥에서도 확인됨.
 
@@ -235,3 +243,8 @@ Not included: general overheads, large equipment and construction, which the 202
 17. 디킨대학교 도서관 AI 평가(07시 바퀴에 엶): https://blogs.deakin.edu.au/article/library-ai-evaluations-goes-public/ , 방법: https://deakin.libguides.com/AI-Evaluations/Library-approach
 18. CRL AI 시험대 구상 글(07시 바퀴에 엶, 하는지는 글에 없음): https://www.crl.edu/concept-note-ai-testbed
 19. 영국 지방정부협회 AI 평가 도구 모음(08시 바퀴에 엶, 날짜 표시 없음, 이용허락 표시 못 찾음 — 요약만): https://www.local.gov.uk/node/8285643 , 1단계 https://www.local.gov.uk/node/8285649 , 2단계 https://www.local.gov.uk/node/8285659
+20. 2026년 공고를 옮긴 글(2026-03-08, 09시 바퀴에 엶. 신청서 파일의 속은 없음): https://bibliophilevirtuallibrary.com/2026/03/08/%F0%9F%93%A2-call-for-proposals-international-federation-of-library-associations-and-institutions-ifla-impact-innovation-fund-%F0%9F%92%A1-%F0%9F%97%93-last-date-19-april-2026/
+21. 영국 정부 AI 지식 나눔터의 시킨 말 모음(2026-07-02 저장 사본, 47개 가운데 17개 "Verified"): https://tnaqa.mirrorweb.com/ukgwa/20260702051915mp_/https://ai.gov.uk/knowledge-hub/prompts
+22. 런던 LOTI 시킨 말 모음 시범: https://loti.london/resources/prompt-productivity-library-pilot/
+23. 미국 사우스다코타 주립도서관 견본(2026-01 로 보임): https://library.sd.gov/LIB/documents/PL-AIprompts.pdf
+- 20~23번은 자동 요약 도구를 거쳐 읽었다. 이용조건은 확인 못 함(요약만). 21번의 시킨 말 하나하나는 열지 않았다.
