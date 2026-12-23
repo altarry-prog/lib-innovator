@@ -1,7 +1,7 @@
 # I3: IFLA Impact and Innovation Fund
 
 > **제출 주체 확인 전 (submitting member not yet confirmed) — IFLA 회원 자격과 한 건 제한은 사용자와 기관이 정한다.**
-> 본 날: 2026-12-23(열두째 판, 11시 바퀴). **2027년 공고: 12-23 11시 없음**(다시 검색, 2026년 공고만 나옴. 새 소식 목록은 12-22 에 저장된 사본으로 11-25~12-08 글 20개를 봤고 I3 이야기가 없었다 [8]. 12-08~12-22 글은 06시에 봄 [14]). 이 기금이 2027년에도 열리는지도 확인 못 함. 아래는 2026년 회차 규칙이다.
+> 본 날: 2026-12-23(열세째 판, 12시 바퀴). **2027년 공고: 12-23 12시 확인, 없음**(다시 검색, 2026년 공고만 나옴. 새 소식 목록은 12-22 에 저장된 사본으로 11-25~12-08 글 20개를 봤고 I3 이야기가 없었다 [8]. 12-08~12-22 글은 06시에 봄 [14]). 이 기금이 2027년에도 열리는지도 확인 못 함. 아래는 2026년 회차 규칙이다.
 
 ## 1. 2026년 회차 [1]
 | | |
@@ -15,7 +15,18 @@
 | 못 쓰는 돈 | 일반 운영비, 공사·큰 장비, 사업과 무관한 비용, 결과물과 이어지지 않은 장학금 |
 | 내야 할 것 | 짧은 중간 보고, 끝난 뒤 두 달 안에 영향 보고서, 지식 나눔 산출물 하나 이상. **CC BY 4.0 공개**, 권리는 만든 쪽에 남음 |
 | 날짜 | 3월 4일 공고 → 4월 19일 마감 → 5월 4일 발표 → 5월 11일부터 → 9월 중간 보고 → 12월 31일까지 끝 |
-| 양식 | 워드 신청서 하나. **속 물음과 글자 수 제한은 확인 못 함**(두 바퀴 모두 파일을 열지 못함) |
+| 양식 | 워드 신청서 하나. **속 물음과 글자 수 제한은 확인 못 함**(12시에도 여는 허락이 나지 않음. 사람이 [24]를 한 번 받으면 됨) |
+
+**심사 기준의 속 물음** (12시 바퀴에 공고 [1]을 다시 읽음. 뜻만 옮김. 배점 숫자는 공고에 없음)
+| 기준 | 공고가 보는 것 | 우리 안 |
+|---|---|---|
+| Alignment | 유엔 지속가능발전목표 같은 넓은 목표, 정보의 온전함·포용·디지털 역량 등 | 닿음. 목표 이름은 새 공고를 보고 맞춤 |
+| Innovation | 새 생각·모델·서비스 / **다른 나라나 분야에서 된 방법을 고쳐 씀** / **실험하고 배우는 계획이 짜임새 있음** | 셋째가 가장 잘 맞음. 둘째도 솔직하게 쓸 수 있음(견주라는 원칙은 남의 것) |
+| Impact | 문제가 분명함 / 점검·평가 계획 / 한 일과 달라진 것의 지표 / 결과를 적어 알리겠다는 약속 | 계획은 있음. **현장 값 0** |
+| Partnership | 도서관 안팎의 짝, IFLA 분과, 보태는 돈이나 일손(있으면 좋음) | **없음** |
+| Sustainability | 돈이 끝난 뒤 이어 갈 계획 / **윤리·위험·개인정보 보호** | 뒤의 것은 Risks 에 있음. 앞의 것은 맡을 곳이 빈칸 |
+| Scalability | 넓히거나 옮겨 쓸 수 있음 / 잘된 것을 알리는 계획 | 틀은 있음. 옮겨 본 적 없음 |
+| Achievability | 할 만한 일정과 예산 / 그해 12월 말까지 끝냄 | 예산 빈칸 |
 
 ## 2. 2026년에 뽑힌 곳 [2]
 51건이 들어와 **3건**이 뽑혔다. IFLA 회장의 2026년 6월 글은 뽑힌 곳을 리투아니아·카타르·나이지리아라고만 적었다 [11]. 뽑힌 곳을 알린 IFLA 글은 있는 것만 알고 못 열었다. 사업 내용은 유럽 국립도서관장 회의(CENL) 글과 리투아니아 언론 [3]으로 봤다. 언론은 게이츠재단이 뒷받침한 기금이라고 적었다.
@@ -56,7 +67,7 @@
 - 일부 원천은 이용조건 때문에 CC BY 로 다시 낼 수 없다. 산출물에는 방법·코드·우리가 쓴 글만 넣고, 자료는 주소로 잇는다.
 - 틀은 정식 시험 전이고 현장 이용 기록이 없다. Impact 에서 가장 약하다.
 
-## 4. 영어 초안 (열두째 판)
+## 4. 영어 초안 (열세째 판)
 > 대괄호 번호는 연구실 근거 번호다. 08시대에 장부에서 `확인`인지 봤고, 10시 바퀴에 남긴 번호를 다시 맞댔다. **낼 때 번호를 지우고, 그때도 `확인`인지 다시 본다.** 양식을 못 봐서 차례는 우리가 정했다. 전국도서관표준데이터(이용조건 "기관별 확인")에서 나온 도시별 수와 인구는 이번 판에서 뺐다.
 
 **Applicant to be confirmed.** (Submitting member not yet confirmed.)
@@ -105,7 +116,7 @@ These are outcomes of our own testing. None is an outcome in a library.
 - **Solutions we count as successful: none.** Some tests did meet the pass marks set for them. We do not count them, because the test proved too weak, or because a simple method or a plain AI request did as well or better.
 
 **Done, but without confirmed figures** (mostly grading notes; no numbers are given)
-- In all we have worked on twenty-two cases. Seventeen were closed or withdrawn, twelve of them before we built anything and five only after a tool or form had been built and tested. One (closing days) is finished as a set of worked examples, one is waiting, and three are still running. **None produced a solution we count as successful.** This is why the project offers a way of comparing first, not a tool. It is the record of one team, and does not show that libraries would find the same.
+- In all we have worked on twenty-five cases. Twenty were closed or withdrawn, fifteen of them before we built anything and five only after a tool or form had been built and tested. One (closing days) is finished as a set of worked examples, one is waiting, and three are still running. **None produced a solution we count as successful.** This is why the project offers a way of comparing first, not a tool. It is the record of one team, and does not show that libraries would find the same.
 - Plain AI requests were enough for made-up staff rosters, for finding the by-law article that sets closing days, and for national staffing and collection standards. We dropped or did not build tools for these.
 - Some ideas could not be tested fairly: plain-language course notices showed no confirmed errors to improve on, and no reliable answer key could be made for libraries about to open. Others had too little to report, such as differences between two lists of cultural facilities.
 - **One task where the simple method was not enough.** The task is to flag small community libraries whose operation can no longer be confirmed two years later. Three scoring rules written by plain AI requests each did better than the best of three simple rankings by more than the margin set in advance; a second calculation confirmed this. [C105-05] In our grading notes, our own solution did no better than those requests, so we keep the instruction and its test record, not a tool. The answers from an even earlier run were not kept and nobody could recheck it, which is one reason we now store the instruction and the answers together. We withhold the figures because the reuse terms of the source are not confirmed. The flag does not mean closure and should not be used to withdraw support.
@@ -165,7 +176,7 @@ Three outputs are meant to be picked up by a library that has never met us. All 
 | "Too good to be true" check | Three questions for finding data fields that were filled in after the outcome was known. Written after this happened in our tender task |
 | Ten-minute first try for one librarian with a chat assistant | Korean text. One of our AI agents walked through it once and we corrected the unclear steps it met. The ten minutes is a design goal; no librarian has tried or timed it |
 
-**3. Screened-out record.** A list of ideas that were stopped, with the reason, so that others need not start from zero. For each: the task, the simple method, the pass mark, what happened, and what would justify trying again. Seventeen entries exist in our working notes. The reasons differ and are kept apart: a simple method or a plain AI request was enough; our tool missed its pass mark; there was too little to detect; or no fair test could be made. The record does not say that AI fails at these tasks.
+**3. Screened-out record.** A list of ideas that were stopped, with the reason, so that others need not start from zero. For each: the task, the simple method, the pass mark, what happened, and what would justify trying again. Twenty entries exist in our working notes; the most recent have not all been checked a second time. The reasons differ and are kept apart: a simple method or a plain AI request was enough; our tool missed its pass mark; there was too little to detect; or there was no reliable answer key or too few known cases for a fair test. The record does not say that AI fails at these tasks.
 
 **How it would be handed on (planned; none of this exists yet)**
 - *A pack for trainers.* One worked example, one blank page and notes on common mistakes, so that a librarian who has done one comparison can show colleagues how to do another. We would count how many do.
@@ -195,12 +206,12 @@ The 2026 call named information integrity and digital skills among its interests
 | Criterion | What we can say now | Gap |
 |---|---|---|
 | Alignment | Information integrity and support for small teams | Name the relevant goals once the call is open |
-| Innovation | No new tool. A shared record for each task: instruction, test written first and failures kept together, passed from one library to another | Library associations and governments already ask for comparison and testing, and some already share prompts; our part is small libraries, everyday tasks and the shared record. No tool of ours has beaten a plain AI request |
-| Impact | Clear group and measures | **No field results. Weakest point** |
+| Innovation | A structured plan for trying things and learning from them: pass marks written first, simple methods compared, failures kept. It adapts advice that already exists elsewhere (compare before adopting) to small libraries. No new tool. A shared record for each task: instruction, test written first and failures kept together, passed from one library to another | Library associations and governments already ask for comparison and testing, and some already share prompts; our part is small libraries, everyday tasks and the shared record. No tool of ours has beaten a plain AI request |
+| Impact | Clear group; indicators for both outputs and outcomes; a commitment to publish failures as well | **No field results. Weakest point** |
 | Partnership | None confirmed; the partner's part is now described step by step | At least one partner library, ideally abroad; an IFLA section |
-| Sustainability | Designed as a yearly routine tied to annual statistics; a regional library could run it for smaller ones | Not repeated yet; named owner after the grant; running cost |
+| Sustainability | Risks and data protection are addressed below: no user records are entered. Designed as a yearly routine tied to annual statistics; a regional library could run it for smaller ones | Not repeated yet; named owner after the grant; running cost |
 | Scalability | Written to be moved to other places | Not yet tried elsewhere by a librarian |
-| Achievability | Small, staged work | Staff time to be agreed by the applicant |
+| Achievability | Small, staged work: a few libraries, two tasks each, finished within the grant period | No budget yet; staff time to be agreed by the applicant |
 
 ### Timeline outline
 Dates to follow the next call. Agree measures with partners → librarians try it → mid-term update → separate check → publish guide and impact report.
@@ -229,7 +240,7 @@ Not included: general overheads, large equipment and construction, which the 202
 - **Legal misreading:** outputs point to the article and do not give legal opinions.
 
 ## 5. 스스로 매긴 점수 — 둘째 판 (2026-12-23 03시, 낼 글에는 넣지 않음)
-> **가장 새 점수는 10시 바퀴에 글을 쓰지 않은 검증원-4 가 열째 판에 매긴 8 / 21(크게 보는 셋 4 / 9)이다.** 06시·09시와 같다. 아래 03시 표와 다른 것은 Partnership 0 → 1 하나다. "계획이 있음"을 1로 친 것이고 **짝은 여전히 없다**(0으로 치면 7 / 21). 열한째·열두째 판은 안 잼.
+> **가장 새 점수는 10시 바퀴에 글을 쓰지 않은 검증원-4 가 열째 판에 매긴 8 / 21(크게 보는 셋 4 / 9)이다.** 06시·09시와 같다. 아래 03시 표와 다른 것은 Partnership 0 → 1 하나다. "계획이 있음"을 1로 친 것이고 **짝은 여전히 없다**(0으로 치면 7 / 21). 열한째~열세째 판은 안 잼.
 2026년 공고의 기준 일곱 [1]으로 매겼다(이번에 공고를 다시 읽어 기준을 맞댔다). **배점은 공고에서 확인하지 못했고, 아래 0~3점은 우리가 정한 눈금이다.** IFLA 의 점수가 아니다. 초안을 쓴 E2 자리가 매겼다.
 눈금: 0 = 없음 · 1 = 말이나 계획만 있음 · 2 = 확인된 근거가 일부 있음 · 3 = 근거가 충분하고 바깥에서도 확인됨.
 
@@ -281,3 +292,5 @@ Not included: general overheads, large equipment and construction, which the 202
 23. 미국 사우스다코타 주립도서관 견본(2026-01 로 보임): https://library.sd.gov/LIB/documents/PL-AIprompts.pdf
 - 11시 바퀴: 12·13번을 다시 엶(13번은 12-22 저장 사본. 이 기금이 뒷받침했다고 적혀 있음). 2번은 여는 허락을 받지 못해 전에 본 것을 쓴다. IFLA 가 뽑힌 곳을 알린 글은 검색에서도 못 찾음.
 - 20~23번은 자동 요약 도구를 거쳐 읽었다. 이용조건은 확인 못 함(요약만). 21번의 시킨 말 하나하나는 열지 않았다.
+24. 2026년 신청서 파일(12시 바퀴에 열려 했으나 여는 허락이 나지 않음): https://www.ifla.org/wp-content/uploads/IFLA-Impact-and-Innovation-Fund-Intake-Form.docx
+- 12시 바퀴: 1번을 다시 엶(12-22 저장 사본, 2027년 회차 이야기 없음). 검색 셋에 뽑힌 곳은 여전히 셋뿐이고 IFLA 가 직접 낸 목록은 못 찾음. 겹침 판단은 2절 그대로다.
