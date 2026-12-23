@@ -1,7 +1,7 @@
 # I3: IFLA Impact and Innovation Fund
 
 > **제출 주체 확인 전 (submitting member not yet confirmed) — IFLA 회원 자격과 한 건 제한은 사용자와 기관이 정한다.**
-> 본 날: 2026-12-23(열넷째 판, 13시 바퀴. 사례 수는 12:21 바퀴 끝 기준). **2027년 공고: 12-23 12시 확인, 없음**(13시에는 다시 찾지 않음. 12시 검색에는 2026년 공고만 나옴. 새 소식 목록은 12-22 에 저장된 사본으로 11-25~12-08 글 20개를 봤고 I3 이야기가 없었다 [8]. 12-08~12-22 글은 06시에 봄 [14]). 이 기금이 2027년에도 열리는지도 확인 못 함. 아래는 2026년 회차 규칙이다.
+> 본 날: 2026-12-23(열다섯째 판, 14시 바퀴. 사례 수는 13:21 바퀴 끝 기준). **2027년 공고: 12-23 12시 확인, 없음**(13·14시에는 다시 찾지 않음. 12시 검색에는 2026년 공고만 나옴. 새 소식 목록은 12-22 에 저장된 사본으로 11-25~12-08 글 20개를 봤고 I3 이야기가 없었다 [8]. 12-08~12-22 글은 06시에 봄 [14]). 이 기금이 2027년에도 열리는지도 확인 못 함. 아래는 2026년 회차 규칙이다.
 
 ## 1. 2026년 회차 [1]
 | | |
@@ -67,7 +67,7 @@
 - 일부 원천은 이용조건 때문에 CC BY 로 다시 낼 수 없다. 산출물에는 방법·코드·우리가 쓴 글만 넣고, 자료는 주소로 잇는다.
 - 틀은 정식 시험 전이고 현장 이용 기록이 없다. Impact 에서 가장 약하다.
 
-## 4. 영어 초안 (열넷째 판)
+## 4. 영어 초안 (열다섯째 판)
 > 대괄호 번호는 연구실 근거 번호다. 08시대에 장부에서 `확인`인지 봤고, 10시 바퀴에 남긴 번호를 다시 맞댔다. **낼 때 번호를 지우고, 그때도 `확인`인지 다시 본다.** 양식을 못 봐서 차례는 우리가 정했다. 전국도서관표준데이터(이용조건 "기관별 확인")에서 나온 도시별 수와 인구는 이번 판에서 뺐다.
 
 **Applicant to be confirmed.** (Submitting member not yet confirmed.)
@@ -117,7 +117,7 @@ These are outcomes of our own testing. None is an outcome in a library.
 - **Solutions we count as successful: none.** Some tests did meet the pass marks set for them. We do not count them, because the test proved too weak, or because a simple method or a plain AI request did as well or better.
 
 **Done, but without confirmed figures** (mostly grading notes; no numbers are given)
-- In all we have worked on twenty-seven cases. Twenty-one were closed or withdrawn, sixteen of them before we built anything and five only after a tool or form had been built and tested. One (closing days) is finished as a set of worked examples, one is waiting, and four are still running. **None produced a solution we count as successful.** This is why the project offers a way of comparing first, not a tool. It is the record of one team, and does not show that libraries would find the same.
+- In all we have worked on twenty-eight cases. Twenty-three were closed or withdrawn, eighteen of them before we built anything and five only after a tool or form had been built and tested. One (closing days) is finished as a set of worked examples, one is waiting, and three are still running. **None produced a solution we count as successful.** This is why the project offers a way of comparing first, not a tool. It is the record of one team, and does not show that libraries would find the same.
 - Plain AI requests were enough for made-up staff rosters, for finding the by-law article that sets closing days, and for national staffing and collection standards. We dropped or did not build tools for these.
 - Some ideas could not be tested fairly: plain-language course notices showed no confirmed errors to improve on, and no reliable answer key could be made for libraries about to open. Others had too little to report, such as differences between two lists of cultural facilities.
 - **One task where the simple method was not enough.** The task is to flag small community libraries whose operation can no longer be confirmed two years later. Three scoring rules written by plain AI requests each did better than the best of three simple rankings by more than the margin set in advance; a second calculation confirmed this. [C105-05] In our grading notes, our own solution did no better than those requests, so we keep the instruction and its test record, not a tool. The answers from an even earlier run were not kept and nobody could recheck it, which is one reason we now store the instruction and the answers together. We withhold the figures because the reuse terms of the source are not confirmed. The flag does not mean closure and should not be used to withdraw support.
@@ -177,7 +177,7 @@ Three outputs are meant to be picked up by a library that has never met us. All 
 | "Too good to be true" check | Three questions for finding data fields that were filled in after the outcome was known. Written after this happened in our tender task |
 | Ten-minute first try for one librarian with a chat assistant | Korean text. One of our AI agents walked through it once and we corrected the unclear steps it met. The ten minutes is a design goal; no librarian has tried or timed it |
 
-**3. Screened-out record.** A list of ideas that were stopped, with the reason, so that others need not start from zero. For each: the task, the simple method, the pass mark, what happened, and what would justify trying again. Twenty-one entries exist in our working notes; the most recent have not all been checked a second time. The reasons differ and are kept apart: a simple method or a plain AI request was enough; our tool missed its pass mark; there was too little to detect; or there was no reliable answer key or too few known cases for a fair test. The record does not say that AI fails at these tasks.
+**3. Screened-out record.** A list of ideas that were stopped, with the reason, so that others need not start from zero. For each: the task, the simple method, the pass mark, what happened, and what would justify trying again. Twenty-three entries exist in our working notes; the figures behind the most recent have not all been checked a second time. The reasons differ and are kept apart: a simple method or a plain AI request was enough; our tool missed its pass mark; there was too little to detect; or there was no reliable answer key or too few known cases for a fair test. The record does not say that AI fails at these tasks.
 
 **How it would be handed on (planned; none of this exists yet)**
 - *A pack for trainers.* One worked example, one blank page and notes on common mistakes, so that a librarian who has done one comparison can show colleagues how to do another. We would count how many do.
@@ -241,8 +241,8 @@ Not included: general overheads, large equipment and construction, which the 202
 - **Legal misreading:** outputs point to the article and do not give legal opinions.
 
 ## 5. 스스로 매긴 점수 — 둘째 판 (2026-12-23 03시, 낼 글에는 넣지 않음)
-> **가장 새 점수는 10시 바퀴에 글을 쓰지 않은 검증원-4 가 열째 판에 매긴 8 / 21(크게 보는 셋 4 / 9)이다.** 06시·09시와 같다. 아래 03시 표와 다른 것은 Partnership 0 → 1 하나다. "계획이 있음"을 1로 친 것이고 **짝은 여전히 없다**(0으로 치면 7 / 21). 열한째~열넷째 판은 안 잼.
-> **깎인 까닭과 열넷째 판** (점수는 매기지 않음): Sustainability — 지난 일곱 해 자료로 같은 시험을 되풀이한 기록이 생김 [C111-08], 비용은 아직 없음. Achievability — 예산 칸마다 먼저 셀 것을 적음, 금액은 아직 없음. Innovation(채운 한 장) · Impact(현장 값) · Partnership(짝) · Scalability(다른 곳에서 해 봄) — **새 근거 없음.**
+> **점수는 10시 바퀴에 글을 쓰지 않은 검증원-4 가 열째 판에 매긴 8 / 21(크게 보는 셋 4 / 9)이다.** 06시·09시와 같다. 아래 03시 표와 다른 것은 Partnership 0 → 1 하나다. "계획이 있음"을 1로 친 것이고 **짝은 여전히 없다**(0으로 치면 7 / 21). 13시 바퀴에 검증원-6 이 열셋째 판을 다시 매겼고 8 / 21 그대로였다(앞 점수를 알고 매겨 눈가림이 아니다). 열넷째·열다섯째 판은 안 잼.
+> **깎인 까닭과 열넷째 판**(열다섯째 판에는 새 근거 없음) (점수는 매기지 않음): Sustainability — 지난 일곱 해 자료로 같은 시험을 되풀이한 기록이 생김 [C111-08], 비용은 아직 없음. Achievability — 예산 칸마다 먼저 셀 것을 적음, 금액은 아직 없음. Innovation(채운 한 장) · Impact(현장 값) · Partnership(짝) · Scalability(다른 곳에서 해 봄) — **새 근거 없음.**
 2026년 공고의 기준 일곱 [1]으로 매겼다(이번에 공고를 다시 읽어 기준을 맞댔다). **배점은 공고에서 확인하지 못했고, 아래 0~3점은 우리가 정한 눈금이다.** IFLA 의 점수가 아니다. 초안을 쓴 E2 자리가 매겼다.
 눈금: 0 = 없음 · 1 = 말이나 계획만 있음 · 2 = 확인된 근거가 일부 있음 · 3 = 근거가 충분하고 바깥에서도 확인됨.
 
