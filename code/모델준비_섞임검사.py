@@ -49,7 +49,9 @@ def 물음열쇠(s):
     return re.sub(r'[\s\W_]+', '', s or '')
 
 def main():
-    시험 = 읽기('시험/*.jsonl'); 학습 = 읽기('학습/*.jsonl'); 대기 = 읽기('대기/**/*.jsonl')
+    시험 = 읽기('시험/*.jsonl'); 학습 = 읽기('학습/*.jsonl')
+    # 대기/검증/ 은 검증원이 받은 물음 사본·내답·판정 기록이라 문항이 아니다(같은 물음으로 세지 않는다. 심화 12-24 09:25)
+    대기 = [x for x in 읽기('대기/**/*.jsonl') if not x.get('_파일', '').replace(os.sep, '/').startswith('대기/검증/')]
     실패 = 0
     시험조 = collections.defaultdict(list); 학습조 = collections.defaultdict(list)
     for x in 시험:
@@ -93,7 +95,7 @@ def main():
             print(f'   홀로 가장 긴 보기가 있는 문항 {len(홀로)} 가운데 그것이 정답 {len(맞)} ({len(맞)/len(홀로):.0%}, 우연이면 25%)')
         빠짐 = collections.Counter(c for x in 시험 for c in 시험칸 if c not in x)
         print('   빠진 칸', dict(빠짐))
-        미확인 = sum(1 for x in 시험 if x.get('검증') != '확인')
+        미확인 = sum(1 for x in 시험 if '검증' in x and not str(x.get('검증')).startswith('확인'))  # '확인(검증원, 날짜)' 꼴도 확인. 칸이 없는 본보기 1판 40은 '빠진 칸'에서 센다
         print(f"   시험 자리에 있으면서 검증이 '확인'이 아닌 문항: {미확인}")
     print('4) 갈래', '시험', dict(collections.Counter(x.get('갈래', '(없음)') for x in 시험)), '학습', dict(collections.Counter(x.get('갈래', '(없음)') for x in 학습)))
     if 학습:
