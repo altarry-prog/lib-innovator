@@ -370,7 +370,7 @@ def main():
     if not 보기만:
         os.makedirs(낼곳, exist_ok=True)
         for f in glob.glob(os.path.join(낼곳, "*.jsonl")):
-            if os.path.basename(f) not in 결과:
+            if os.path.basename(f) not in 결과 and not os.path.basename(f).startswith("빗나간지문"):  # 빗나간 지문 묶음은 다른 코드가 만든다(모델준비_빗나간지문.py)
                 os.remove(f)
         for 이름, 줄들 in 결과.items():
             with open(os.path.join(낼곳, 이름), "w", encoding="utf-8") as w:
