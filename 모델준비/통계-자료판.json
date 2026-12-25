@@ -1,0 +1,123 @@
+{
+ "설명": "통계 판마다 고정한 gov-lib-data 커밋과 원천 지문(git 개체 번호). code/모델준비_통계_자료판.py 가 읽고 쓴다. 나라장터의 살아 있는 파일(result·contract·works.csv)을 쓴 판은 2026-12-23 수집본(0cab50b), 나머지는 12-25 09:25 에 받은 판(그 사이 바뀐 적 없음)으로 고정했다.",
+ "판": {
+  "시험/통계-나라장터-1판.jsonl": {
+   "커밋": "0cab50bc4a7f74176fd736879f5bfad1c44907f3",
+   "원천": {
+    "data/g2b_culture/works.csv": "abd2a32d4c60ee7f5560441599422f92b60d9af4"
+   }
+  },
+  "시험/통계-나라장터-용역-1판.jsonl": {
+   "커밋": "0cab50bc4a7f74176fd736879f5bfad1c44907f3",
+   "원천": {
+    "data/g2b_culture/contract.csv": "d487c1195cfebd95f2dde38cd8e609959b002bf5"
+   }
+  },
+  "시험/통계-유찰-1판.jsonl": {
+   "커밋": "0cab50bc4a7f74176fd736879f5bfad1c44907f3",
+   "원천": {
+    "data/g2b_culture/result.csv": "b2087ddfd3d9d979547a9691ed0b593c23460fda"
+   }
+  },
+  "시험/통계-사서교사-1판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/schoollib-teachers": "de1861bdc10c106506ded9e05ff6d8111d637a6a"
+   }
+  },
+  "시험/통계-없음-2판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/population": "9efb4b173170976e13403b4eac207e0543259175",
+    "data/chongram-culture-center": "54db573d69e6f503766941bdfe7069a712b2ecea"
+   }
+  },
+  "시험/통계-인구-1판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/population": "9efb4b173170976e13403b4eac207e0543259175"
+   }
+  },
+  "시험/통계-인구-2판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/population": "9efb4b173170976e13403b4eac207e0543259175"
+   }
+  },
+  "시험/통계-총람-1판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/chongram-literature": "0d381a961203f43406ae7fa8dd492c6ba35352fb",
+    "data/chongram-lvcl": "ed5afee35b38b6c2754143bd068bd363c48adc27",
+    "data/chongram-arts-hall": "b52e7a2218306b3248d40e5fa2aec5071b3e217e"
+   }
+  },
+  "시험/통계-총람-2판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/chongram-museum": "cc305293759501f25b61549e2860649dab6d71fa",
+    "data/chongram-gallery": "f274aec91cc5aa2d1ab0912d87aa168227bedbe8",
+    "data/chongram-foundation": "1a37106ed67de1034814b945f415423e4b9eaae3",
+    "data/chongram-culture-house": "d228464ea44a52cc0996c2ccc9461fddc914f51e"
+   }
+  },
+  "시험/통계-총람-3판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/chongram-culture-center": "54db573d69e6f503766941bdfe7069a712b2ecea"
+   }
+  },
+  "시험/통계-총람-4판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/chongram-culture-center": "54db573d69e6f503766941bdfe7069a712b2ecea"
+   }
+  },
+  "학습/통계-나라장터-1판.jsonl": {
+   "커밋": "0cab50bc4a7f74176fd736879f5bfad1c44907f3",
+   "원천": {
+    "data/g2b_culture/works.csv": "abd2a32d4c60ee7f5560441599422f92b60d9af4"
+   }
+  },
+  "학습/통계-나라장터-용역-1판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/g2b_culture/contract-2016.csv": "cfeddc8e9e24b88c7e0cd8d88a692667e30d5e88",
+    "data/g2b_culture/contract-2017.csv": "1f0e1639f0ffed281b8cfa3bb336c7d147bed6ea",
+    "data/g2b_culture/contract-2018.csv": "bee3c84fc8638d064249aae3fe868ad8050a4349",
+    "data/g2b_culture/contract-2019.csv": "91ba659c23cc00a2f7b2dd78a166834d7ef99f43",
+    "data/g2b_culture/contract-2020.csv": "2173aef777afd68dd74ffc188a397c239a1fee4b",
+    "data/g2b_culture/contract-2021.csv": "c61eb5de0a15675f5a551404d4e7af98335c2110",
+    "data/g2b_culture/contract-2022.csv": "210d4313876b9afa6dfdbba66a4707caf686d5c3",
+    "data/g2b_culture/contract-2023.csv": "f877344b540467e66a65b0d2fe2a9335f645cb9d",
+    "data/g2b_culture/contract-2024.csv": "823ab1b641dae001fd150e77f9dcc801a1c2858e"
+   }
+  },
+  "학습/통계-유찰-1판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/g2b_culture/result-2016.csv": "1cae8e36cce0a0abf8fe1eaf2b512a28e9b2ccec",
+    "data/g2b_culture/result-2017.csv": "419aaed29e745f45351477c87b3dee5f9a26e446",
+    "data/g2b_culture/result-2018.csv": "0d53b14549334445346c0ab3763f6924390b2fc1",
+    "data/g2b_culture/result-2019.csv": "3bcff87bef01d4733def7804c7b7899f65a0eca0",
+    "data/g2b_culture/result-2020.csv": "55413da7221598ce5d6641c0291c61171ddf32ad",
+    "data/g2b_culture/result-2021.csv": "a5a9d6099cb1f1d3fc8a0fa7985cadb4f52620e1",
+    "data/g2b_culture/result-2022.csv": "37647415a2a245fb5b23d000074ba66482f78e9a",
+    "data/g2b_culture/result-2023.csv": "93d8f14ae938c35d33d3ccf9199c986a35c92e93",
+    "data/g2b_culture/result-2024.csv": "5d04f2662b2e05d2f5309528896fe7215699c76f"
+   }
+  },
+  "학습/통계-인구-1판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/population": "9efb4b173170976e13403b4eac207e0543259175"
+   }
+  },
+  "학습/통계-인구-2판.jsonl": {
+   "커밋": "b87620780808a8f8281aca3dbae5c007405530e1",
+   "원천": {
+    "data/population": "9efb4b173170976e13403b4eac207e0543259175"
+   }
+  }
+ }
+}

@@ -446,7 +446,7 @@ assert len(시험) == 30 and len({r["물음"].split("\n\n")[1] for r in 시험})
 난수.shuffle(시험)
 with open(대기 / "학습-통계-유찰-1판-0717.jsonl", "w", encoding="utf-8", newline="\n") as f:
     for i, (q, a, 근거) in enumerate(학습, 1):
-        f.write(json.dumps({"id": f"통계-유찰-0717-{i:03d}", "질문": q, "답": a, "근거": 근거, "갈래": "통계", "이용조건": meta["이용조건"],
+        f.write(json.dumps({"id": f"통계-유찰-학습-0717-{i:03d}", "질문": q, "답": a, "근거": 근거, "갈래": "통계", "이용조건": meta["이용조건"],
                             "만든이": 만든이, "검증": "미검증"}, ensure_ascii=False) + "\n")
 자리 = [i % 4 for i in range(30)]
 난수.shuffle(자리)

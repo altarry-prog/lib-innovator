@@ -85,6 +85,11 @@ def main():
     for k, v in list(dup.items())[:20]:
         print('   ', v)
     실패 += bool(dup)
+    # 시험 번호와 학습 id 가 같은 글자면 두 묶음을 합칠 때 서로 덮어쓴다(gpt 12-25 09:00, 심화 12-25 09:25). 수만 든 번호(1, 2, …)는 뺀다
+    시험번호 = {str(x.get('번호')) for x in 시험 if not str(x.get('번호')).isdigit()}
+    겹번호 = sorted(시험번호 & {str(x.get('id')) for x in 학습})
+    print(f'2-1) 시험 번호와 학습 id 가 같은 것: {len(겹번호)}', 겹번호[:5] if 겹번호 else '')
+    실패 += bool(겹번호)
     if 시험:
         자리 = collections.Counter(x.get('정답') for x in 시험)
         print('3) 정답 자리', dict(sorted(자리.items(), key=lambda t: str(t[0]))))
