@@ -33,7 +33,8 @@ def 읽기(패턴):
 def 근거글(x):
     g = x.get('근거', '')
     if isinstance(g, list):
-        return [f"{d.get('출처','')} {d.get('위치','')}" for d in g]
+        # 부칙의 조 번호는 본조 번호가 아니다 — 홀짝 가름에서 뺀다(12-26 05:17 바퀴)
+        return [f"{d.get('출처','')} {d.get('위치','')}" for d in g if not str(d.get('위치','')).startswith('부칙')]
     return [g]
 
 def 조열쇠(글):

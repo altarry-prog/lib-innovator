@@ -204,7 +204,7 @@ def main():
                 o = json.loads(줄)
             except ValueError:
                 continue
-            if o.get("발췌") and "해당 내용 없음" not in o["발췌"] and o.get("위치맞음", True):
+            if o.get("id") and o.get("발췌") and "해당 내용 없음" not in o["발췌"] and o.get("위치맞음", True):
                 발췌[o["id"]] = o["발췌"]
 
     연것 = {}
