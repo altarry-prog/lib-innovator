@@ -12,6 +12,8 @@
   조      그 조 전체
   넓힘    그 조가 부르는 같은 법규의 조와 앞뒤 조까지
   관련조  같은 법규에서 물음·답과 낱말이 겹치는 조(길이 상한까지) — "전체"를 근거로 댄 답은 짧으면 "전체", 길면 이것
+  긴지문  "근거 자료에 없음" 쌍은 지문이 길어서 길이만 보고 없음을 맞힐 수 있다. 그래서 없음의 맞짝과, 답이 있는 줄 여덟에 하나(id 로 정함)는
+          그 조에 같은 법규의 관련 조를 상한까지 보태 길게 붙인다
   물음안표 통계 묶음은 물음에 실린 표가 근거다
 나눔은 원래 줄을 따른다 — 나라 법령의 시험 쪽 조는 넓힘·관련조에 넣지 않는다.
 기계 검사는 모델준비_지문검사.py. 원문이 바뀌어 못 찾으면 전에 만든 지문을 그대로 쓴다.
@@ -24,6 +26,7 @@ import os
 import re
 import subprocess
 import sys
+import zlib
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from 모델준비_지문검사 import 검사, 눌림, 원문자  # noqa: E402
@@ -235,6 +238,7 @@ def main():
     갈래수, 갈래통과 = collections.Counter(), collections.Counter()
     물음온, 셈온 = 0, 0
     결과 = {}
+    맞짝들 = {json.loads(줄).get("맞짝") for f in glob.glob(os.path.join(뿌리, "모델준비", "학습", "*.jsonl")) for 줄 in open(f, encoding="utf-8") if 줄.strip()} - {None}
     for f in sorted(glob.glob(os.path.join(뿌리, "모델준비", "학습", "*.jsonl"))):
         이름 = os.path.basename(f)
         결과[이름] = []
@@ -335,6 +339,8 @@ def main():
                     글 = 만들기(단계)
                     if 글:
                         후보.append(("전체" if 전체근거 and 단계 == "조항" else "조항+발췌" if 단계 == "조항" and 더한 else 단계, 글))
+            if not 답.startswith("근거 자료에 없음") and 후보 and 후보[0][0] == "조항" and "관련조" in dict(후보) and (o["id"] in 맞짝들 or zlib.crc32(o["id"].encode()) % 8 == 0):
+                후보.insert(0, ("긴지문", dict(후보)["관련조"]))
             처음실패 = None
             for 범위, 글 in 후보:
                 수없, 이름없, 물, 셈 = 검사(답, 글, 질, o["갈래"], 지역)
