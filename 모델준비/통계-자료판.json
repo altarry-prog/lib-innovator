@@ -118,6 +118,12 @@
    "원천": {
     "data/population": "9efb4b173170976e13403b4eac207e0543259175"
    }
+  },
+  "학습/통계-박물관-1판.jsonl": {
+   "커밋": "e794a8ccdb94404f72811c79f862248b7761b063",
+   "원천": {
+    "data/localdata-museums_and_art_galleries/list.csv": "504a8fa2d953f778018e91cab13a11110c265f39"
+   }
   }
  }
 }
