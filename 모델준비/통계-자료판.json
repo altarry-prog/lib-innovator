@@ -124,6 +124,12 @@
    "원천": {
     "data/localdata-museums_and_art_galleries/list.csv": "504a8fa2d953f778018e91cab13a11110c265f39"
    }
+  },
+  "시험/통계-박물관-1판.jsonl": {
+   "커밋": "7b903999e6befd03c8d60f45cb059d8e0eee9f23",
+   "원천": {
+    "data/localdata-museums_and_art_galleries/list.csv": "504a8fa2d953f778018e91cab13a11110c265f39"
+   }
   }
  }
 }
