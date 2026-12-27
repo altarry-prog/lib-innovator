@@ -43,7 +43,7 @@ def 셈으로나옴(목표글, 아는, 답글=""):
     단 = 10 ** -자리
 
     def 같음(v):
-        return abs(v - 목표) < 단 * (1 - 1e-9) if 자리 == 0 and abs(v - round(v)) > 1e-9 else abs(v - 목표) <= 단 * 0.5000001
+        return abs(v - 목표) < 단 * (1 - 1e-9) if 자리 == 0 and abs(v - round(v)) > 1e-9 else abs(v - 목표) <= 단 * 0.5000001 or (자리 > 0 and -1e-9 <= v - 목표 < 단)  # 소수도 버림을 받는다(1227-1217)
 
     수 = sorted(set(아는))
     if 자리 == 0 and 목표 <= 20:
